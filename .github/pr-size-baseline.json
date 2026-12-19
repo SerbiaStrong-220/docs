@@ -1,0 +1,409 @@
+{
+  "description": "Зафиксированный корпус русского перевода. Не пересчитывается при каждом PR. Включает Markdown, служебные ссылки и якоря; исключает оглавление и ресурсы.",
+  "upstreamCommit": "e2497422b85f3e6f648234dd17439622642818ff",
+  "documentCount": 100,
+  "totalLines": 13209,
+  "averageLines": 132.09,
+  "documents": [
+    {
+      "path": "src/ru/space-station-14/accessibility.md",
+      "lines": 12
+    },
+    {
+      "path": "src/ru/space-station-14/admin-tools.md",
+      "lines": 12
+    },
+    {
+      "path": "src/ru/space-station-14/art.md",
+      "lines": 273
+    },
+    {
+      "path": "src/ru/space-station-14/characters-species.md",
+      "lines": 12
+    },
+    {
+      "path": "src/ru/space-station-14/combat.md",
+      "lines": 87
+    },
+    {
+      "path": "src/ru/space-station-14/core-design.md",
+      "lines": 123
+    },
+    {
+      "path": "src/ru/space-station-14/departments.md",
+      "lines": 30
+    },
+    {
+      "path": "src/ru/space-station-14/mapping.md",
+      "lines": 12
+    },
+    {
+      "path": "src/ru/space-station-14/player-interaction.md",
+      "lines": 16
+    },
+    {
+      "path": "src/ru/space-station-14/roleplay-lore.md",
+      "lines": 12
+    },
+    {
+      "path": "src/ru/space-station-14/round-flow.md",
+      "lines": 12
+    },
+    {
+      "path": "src/ru/space-station-14/user-interface.md",
+      "lines": 12
+    },
+    {
+      "path": "src/ru/space-station-14/user-interface/proposals/playtimereminders.md",
+      "lines": 84
+    },
+    {
+      "path": "src/ru/space-station-14/user-interface/proposals/statpanels.md",
+      "lines": 109
+    },
+    {
+      "path": "src/ru/space-station-14/round-flow/antagonists.md",
+      "lines": 172
+    },
+    {
+      "path": "src/ru/space-station-14/round-flow/proposals/changeling.md",
+      "lines": 349
+    },
+    {
+      "path": "src/ru/space-station-14/round-flow/proposals/cleanup-crew-gamemode.md",
+      "lines": 72
+    },
+    {
+      "path": "src/ru/space-station-14/round-flow/proposals/departmental-economy.md",
+      "lines": 149
+    },
+    {
+      "path": "src/ru/space-station-14/round-flow/proposals/game-director.md",
+      "lines": 257
+    },
+    {
+      "path": "src/ru/space-station-14/round-flow/proposals/paradox-clone.md",
+      "lines": 57
+    },
+    {
+      "path": "src/ru/space-station-14/round-flow/proposals/pizza-delivery-critter.md",
+      "lines": 105
+    },
+    {
+      "path": "src/ru/space-station-14/round-flow/proposals/revolutionaries-codeword-rework.md",
+      "lines": 316
+    },
+    {
+      "path": "src/ru/space-station-14/round-flow/proposals/rogue-drones.md",
+      "lines": 89
+    },
+    {
+      "path": "src/ru/space-station-14/round-flow/proposals/station-ecosystem.md",
+      "lines": 79
+    },
+    {
+      "path": "src/ru/space-station-14/round-flow/proposals/tourists.md",
+      "lines": 83
+    },
+    {
+      "path": "src/ru/space-station-14/round-flow/proposals/turf-war.md",
+      "lines": 57
+    },
+    {
+      "path": "src/ru/space-station-14/round-flow/antagonists/exterminator.md",
+      "lines": 68
+    },
+    {
+      "path": "src/ru/space-station-14/round-flow/antagonists/pursuer.md",
+      "lines": 116
+    },
+    {
+      "path": "src/ru/space-station-14/round-flow/antagonists/space-ninja.md",
+      "lines": 88
+    },
+    {
+      "path": "src/ru/space-station-14/round-flow/antagonists/thief.md",
+      "lines": 126
+    },
+    {
+      "path": "src/ru/space-station-14/round-flow/antagonists/traitors.md",
+      "lines": 219
+    },
+    {
+      "path": "src/ru/space-station-14/round-flow/antagonists/Wizard.md",
+      "lines": 417
+    },
+    {
+      "path": "src/ru/space-station-14/round-flow/antagonists/Xenoborgs.md",
+      "lines": 253
+    },
+    {
+      "path": "src/ru/space-station-14/player-interaction/accent-guidelines.md",
+      "lines": 38
+    },
+    {
+      "path": "src/ru/space-station-14/player-interaction/cartridge-loaders.md",
+      "lines": 85
+    },
+    {
+      "path": "src/ru/space-station-14/player-interaction/proposals/grid-inventory.md",
+      "lines": 91
+    },
+    {
+      "path": "src/ru/space-station-14/player-interaction/proposals/pda-messaging.md",
+      "lines": 150
+    },
+    {
+      "path": "src/ru/space-station-14/mapping/dungeons.md",
+      "lines": 85
+    },
+    {
+      "path": "src/ru/space-station-14/mapping/guidelines.md",
+      "lines": 807
+    },
+    {
+      "path": "src/ru/space-station-14/mapping/guides/general-guide.md",
+      "lines": 412
+    },
+    {
+      "path": "src/ru/space-station-14/departments/atmos.md",
+      "lines": 161
+    },
+    {
+      "path": "src/ru/space-station-14/departments/cargo.md",
+      "lines": 50
+    },
+    {
+      "path": "src/ru/space-station-14/departments/command.md",
+      "lines": 72
+    },
+    {
+      "path": "src/ru/space-station-14/departments/engineering.md",
+      "lines": 76
+    },
+    {
+      "path": "src/ru/space-station-14/departments/medical.md",
+      "lines": 117
+    },
+    {
+      "path": "src/ru/space-station-14/departments/science.md",
+      "lines": 74
+    },
+    {
+      "path": "src/ru/space-station-14/departments/security.md",
+      "lines": 55
+    },
+    {
+      "path": "src/ru/space-station-14/departments/service.md",
+      "lines": 72
+    },
+    {
+      "path": "src/ru/space-station-14/departments/silicon.md",
+      "lines": 151
+    },
+    {
+      "path": "src/ru/space-station-14/departments/silicon/proposals/lawset_modification.md",
+      "lines": 48
+    },
+    {
+      "path": "src/ru/space-station-14/departments/service/guidelines.md",
+      "lines": 12
+    },
+    {
+      "path": "src/ru/space-station-14/departments/service/proposals/joker_roles.md",
+      "lines": 99
+    },
+    {
+      "path": "src/ru/space-station-14/departments/service/proposals/plant-genetics.md",
+      "lines": 75
+    },
+    {
+      "path": "src/ru/space-station-14/departments/service/proposals/theshued-librarian-gameplay.md",
+      "lines": 189
+    },
+    {
+      "path": "src/ru/space-station-14/departments/security/proposals/genpop-prisoners.md",
+      "lines": 81
+    },
+    {
+      "path": "src/ru/space-station-14/departments/security/proposals/reduced-metagaming.md",
+      "lines": 305
+    },
+    {
+      "path": "src/ru/space-station-14/departments/security/proposals/SecDog.md",
+      "lines": 101
+    },
+    {
+      "path": "src/ru/space-station-14/departments/science/anomaly-cores.md",
+      "lines": 64
+    },
+    {
+      "path": "src/ru/space-station-14/departments/science/proposals/anomalous-research-update.md",
+      "lines": 53
+    },
+    {
+      "path": "src/ru/space-station-14/departments/science/proposals/xenoarch-redux.md",
+      "lines": 212
+    },
+    {
+      "path": "src/ru/space-station-14/departments/science/proposals/xenobio.md",
+      "lines": 134
+    },
+    {
+      "path": "src/ru/space-station-14/departments/medical/chemistry.md",
+      "lines": 182
+    },
+    {
+      "path": "src/ru/space-station-14/departments/medical/guidelines.md",
+      "lines": 44
+    },
+    {
+      "path": "src/ru/space-station-14/departments/medical/medical-workgroup.md",
+      "lines": 87
+    },
+    {
+      "path": "src/ru/space-station-14/departments/engineering/engine-containment.md",
+      "lines": 62
+    },
+    {
+      "path": "src/ru/space-station-14/departments/engineering/pow3r.md",
+      "lines": 241
+    },
+    {
+      "path": "src/ru/space-station-14/departments/engineering/proposals/holodeck.md",
+      "lines": 49
+    },
+    {
+      "path": "src/ru/space-station-14/departments/engineering/proposals/machine-upgrading-rework.md",
+      "lines": 115
+    },
+    {
+      "path": "src/ru/space-station-14/departments/engineering/proposals/power-generation.md",
+      "lines": 150
+    },
+    {
+      "path": "src/ru/space-station-14/departments/engineering/proposals/signaller-rework.md",
+      "lines": 122
+    },
+    {
+      "path": "src/ru/space-station-14/departments/cargo/proposals/mail-delivery.md",
+      "lines": 126
+    },
+    {
+      "path": "src/ru/space-station-14/departments/cargo/proposals/salvage-postmortem.md",
+      "lines": 248
+    },
+    {
+      "path": "src/ru/space-station-14/departments/cargo/proposals/salvage-proposal.md",
+      "lines": 257
+    },
+    {
+      "path": "src/ru/space-station-14/departments/atmos/atmos-design-choices.md",
+      "lines": 139
+    },
+    {
+      "path": "src/ru/space-station-14/departments/atmos/guidelines.md",
+      "lines": 284
+    },
+    {
+      "path": "src/ru/space-station-14/departments/atmos/proposals/atmos-rework.md",
+      "lines": 169
+    },
+    {
+      "path": "src/ru/space-station-14/departments/atmos/proposals/inverse-pneumatic-valves.md",
+      "lines": 30
+    },
+    {
+      "path": "src/ru/space-station-14/departments/atmos/proposals/station-air-recirculation.md",
+      "lines": 217
+    },
+    {
+      "path": "src/ru/space-station-14/core-tech/body.md",
+      "lines": 75
+    },
+    {
+      "path": "src/ru/space-station-14/core-tech/chemistry.md",
+      "lines": 10
+    },
+    {
+      "path": "src/ru/space-station-14/core-tech/construction.md",
+      "lines": 466
+    },
+    {
+      "path": "src/ru/space-station-14/core-tech/destructible.md",
+      "lines": 90
+    },
+    {
+      "path": "src/ru/space-station-14/core-tech/device-network.md",
+      "lines": 423
+    },
+    {
+      "path": "src/ru/space-station-14/core-tech/entity-tables.md",
+      "lines": 237
+    },
+    {
+      "path": "src/ru/space-station-14/core-tech/node-networks.md",
+      "lines": 92
+    },
+    {
+      "path": "src/ru/space-station-14/core-tech/npcs.md",
+      "lines": 176
+    },
+    {
+      "path": "src/ru/space-station-14/core-tech/planet.md",
+      "lines": 64
+    },
+    {
+      "path": "src/ru/space-station-14/core-tech/chemistry/metabolism.md",
+      "lines": 57
+    },
+    {
+      "path": "src/ru/space-station-14/core-tech/chemistry/reactions.md",
+      "lines": 53
+    },
+    {
+      "path": "src/ru/space-station-14/core-tech/chemistry/reagents.md",
+      "lines": 77
+    },
+    {
+      "path": "src/ru/space-station-14/core-tech/chemistry/solution-containers.md",
+      "lines": 75
+    },
+    {
+      "path": "src/ru/space-station-14/core-design/design-principles.md",
+      "lines": 87
+    },
+    {
+      "path": "src/ru/space-station-14/character-species/guidelines.md",
+      "lines": 318
+    },
+    {
+      "path": "src/ru/space-station-14/character-species/proposals/vulpkanin.md",
+      "lines": 76
+    },
+    {
+      "path": "src/ru/space-station-14/art/displacement-maps.md",
+      "lines": 52
+    },
+    {
+      "path": "src/ru/general-development/game-area-design-doc.md",
+      "lines": 52
+    },
+    {
+      "path": "src/ru/templates/department-design-template.md",
+      "lines": 68
+    },
+    {
+      "path": "src/ru/wizden-staff/maintainer/design-doc-procedure.md",
+      "lines": 144
+    },
+    {
+      "path": "src/ru/templates/proposal.md",
+      "lines": 111
+    },
+    {
+      "path": "src/ru/general-development/feature-proposals.md",
+      "lines": 137
+    }
+  ]
+}

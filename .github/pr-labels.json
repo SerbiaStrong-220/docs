@@ -1,0 +1,242 @@
+{
+  "sizes": [
+    {
+      "name": "V: Small",
+      "maxPercent": 25,
+      "color": "3cbf50",
+      "description": "До 25% среднего размера переведённого документа включительно."
+    },
+    {
+      "name": "V: Medium",
+      "maxPercent": 100,
+      "color": "f1c40f",
+      "description": "Более 25%, до 100% среднего размера документа включительно."
+    },
+    {
+      "name": "V: Large",
+      "maxPercent": 300,
+      "color": "e67e22",
+      "description": "Более 100%, до 300% среднего размера документа включительно."
+    },
+    {
+      "name": "V: Huge",
+      "maxPercent": null,
+      "color": "d73a49",
+      "description": "Более 300% среднего размера переведённого документа."
+    }
+  ],
+  "departmentPrefix": "D: ",
+  "categoryColor": "1d76db",
+  "defaultCategory": "Documentation",
+  "categories": [
+    {
+      "name": "D: atmos",
+      "paths": [
+        "src/ru/space-station-14/departments/atmos.md",
+        "src/ru/space-station-14/departments/atmos/",
+        "src/ru/assets/images/space-station-14/departments/atmos/"
+      ],
+      "description": "Атмосферный отдел."
+    },
+    {
+      "name": "D: cargo",
+      "paths": [
+        "src/ru/space-station-14/departments/cargo.md",
+        "src/ru/space-station-14/departments/cargo/",
+        "src/ru/assets/images/space-station-14/departments/cargo/"
+      ],
+      "description": "Отдел снабжения."
+    },
+    {
+      "name": "D: command",
+      "paths": [
+        "src/ru/space-station-14/departments/command.md",
+        "src/ru/space-station-14/departments/command/",
+        "src/ru/assets/images/space-station-14/departments/command/"
+      ],
+      "description": "Командование."
+    },
+    {
+      "name": "D: engineering",
+      "paths": [
+        "src/ru/space-station-14/departments/engineering.md",
+        "src/ru/space-station-14/departments/engineering/",
+        "src/ru/assets/images/space-station-14/departments/engineering/"
+      ],
+      "description": "Инженерный отдел."
+    },
+    {
+      "name": "D: medical",
+      "paths": [
+        "src/ru/space-station-14/departments/medical.md",
+        "src/ru/space-station-14/departments/medical/",
+        "src/ru/assets/images/space-station-14/departments/medical/",
+        "src/ru/assets/images/medical/"
+      ],
+      "description": "Медицинский отдел."
+    },
+    {
+      "name": "D: science",
+      "paths": [
+        "src/ru/space-station-14/departments/science.md",
+        "src/ru/space-station-14/departments/science/",
+        "src/ru/assets/images/space-station-14/departments/science/"
+      ],
+      "description": "Научный отдел."
+    },
+    {
+      "name": "D: security",
+      "paths": [
+        "src/ru/space-station-14/departments/security.md",
+        "src/ru/space-station-14/departments/security/",
+        "src/ru/assets/images/space-station-14/departments/security/"
+      ],
+      "description": "Служба безопасности."
+    },
+    {
+      "name": "D: service",
+      "paths": [
+        "src/ru/space-station-14/departments/service.md",
+        "src/ru/space-station-14/departments/service/",
+        "src/ru/assets/images/space-station-14/departments/service/",
+        "src/ru/assets/images/jokerroles/"
+      ],
+      "description": "Сервисный отдел."
+    },
+    {
+      "name": "D: silicon",
+      "paths": [
+        "src/ru/space-station-14/departments/silicon.md",
+        "src/ru/space-station-14/departments/silicon/",
+        "src/ru/assets/images/space-station-14/departments/silicon/"
+      ],
+      "description": "Синтетики."
+    },
+    {
+      "name": "Core-Tech",
+      "paths": [
+        "src/ru/space-station-14/core-tech/",
+        "src/ru/space-station-14/departments.md",
+        "src/ru/space-station-14/art/displacement-maps.md",
+        "src/ru/assets/images/planet/",
+        "src/ru/assets/images/medical/peak-performance.png"
+      ],
+      "description": "Базовые системы и общие межотдельские механики."
+    },
+    {
+      "name": "Core-Design",
+      "paths": [
+        "src/ru/space-station-14/core-design.md",
+        "src/ru/space-station-14/core-design/"
+      ],
+      "description": "Основные и архивные принципы геймдизайна."
+    },
+    {
+      "name": "Design-Process",
+      "paths": [
+        "src/ru/general-development/",
+        "src/ru/templates/",
+        "src/ru/wizden-staff/",
+        "src/ru/assets/images/general-development/"
+      ],
+      "description": "Подготовка, шаблоны и рассмотрение дизайн-документов."
+    },
+    {
+      "name": "Accessibility",
+      "paths": [
+        "src/ru/space-station-14/accessibility.md",
+        "src/ru/space-station-14/accessibility/"
+      ],
+      "description": "Доступность игры."
+    },
+    {
+      "name": "Admin-Tools",
+      "paths": [
+        "src/ru/space-station-14/admin-tools.md",
+        "src/ru/space-station-14/admin-tools/"
+      ],
+      "description": "Инструменты администрирования."
+    },
+    {
+      "name": "Art",
+      "paths": [
+        "src/ru/space-station-14/art.md",
+        "src/ru/space-station-14/art/"
+      ],
+      "description": "Визуальный стиль и графика."
+    },
+    {
+      "name": "Character-Species",
+      "paths": [
+        "src/ru/space-station-14/characters-species.md",
+        "src/ru/space-station-14/character-species/"
+      ],
+      "description": "Персонажи и виды."
+    },
+    {
+      "name": "Combat",
+      "paths": [
+        "src/ru/space-station-14/combat.md",
+        "src/ru/space-station-14/combat/"
+      ],
+      "description": "Боевая система."
+    },
+    {
+      "name": "Mapping",
+      "paths": [
+        "src/ru/space-station-14/mapping.md",
+        "src/ru/space-station-14/mapping/",
+        "src/ru/assets/images/mapping/",
+        "src/ru/assets/misc/dungeon_template.yml"
+      ],
+      "description": "Маппинг и генерация локаций."
+    },
+    {
+      "name": "Player-Interaction",
+      "paths": [
+        "src/ru/space-station-14/player-interaction.md",
+        "src/ru/space-station-14/player-interaction/",
+        "src/ru/assets/images/grid-inventory/"
+      ],
+      "description": "Взаимодействие игроков и их интерфейсы взаимодействия."
+    },
+    {
+      "name": "Roleplay-Lore",
+      "paths": [
+        "src/ru/space-station-14/roleplay-lore.md",
+        "src/ru/space-station-14/roleplay-lore/"
+      ],
+      "description": "Ролевая игра и лор."
+    },
+    {
+      "name": "Round-Flow",
+      "paths": [
+        "src/ru/space-station-14/round-flow.md",
+        "src/ru/space-station-14/round-flow/"
+      ],
+      "description": "Ход раунда, антагонисты и события."
+    },
+    {
+      "name": "User-Interface",
+      "paths": [
+        "src/ru/space-station-14/user-interface.md",
+        "src/ru/space-station-14/user-interface/"
+      ],
+      "description": "Пользовательский интерфейс."
+    },
+    {
+      "name": "Automation",
+      "paths": [
+        ".github/",
+        "scripts/",
+        ".gitattributes"
+      ],
+      "description": "Автоматизация репозитория документации."
+    },
+    {
+      "name": "Documentation",
+      "paths": [],
+      "description": "Общие инструкции, оглавление и служебная документация."
+    }
+  ]
+}

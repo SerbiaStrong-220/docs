@@ -1,0 +1,46 @@
+# © SS220, An EULA/CLA with a hosting restriction, full text: https://raw.githubusercontent.com/SerbiaStrong-220/space-station-14/master/CLA.txt
+# Последнее совпадение имеет приоритет. Каждая папка документов указана отдельно.
+# Меняйте владельца нужной строки; CODEOWNERS не поддерживает переменные.
+
+* @Ady4ik
+/.github/ @Ady4ik
+/agents/ @Ady4ik
+/scripts/ @Ady4ik
+
+/src/ru/ @Ady4ik
+/src/ru/general-development/ @Ady4ik
+/src/ru/space-station-14/ @Ady4ik
+/src/ru/space-station-14/art/ @Ady4ik
+/src/ru/space-station-14/character-species/ @Ady4ik
+/src/ru/space-station-14/character-species/proposals/ @Ady4ik
+/src/ru/space-station-14/core-design/ @Ady4ik
+/src/ru/space-station-14/core-tech/ @Ady4ik
+/src/ru/space-station-14/core-tech/chemistry/ @Ady4ik
+/src/ru/space-station-14/departments/ @Ady4ik
+/src/ru/space-station-14/departments/atmos/ @Ady4ik
+/src/ru/space-station-14/departments/atmos/proposals/ @Ady4ik
+/src/ru/space-station-14/departments/cargo/ @Ady4ik
+/src/ru/space-station-14/departments/cargo/proposals/ @Ady4ik
+/src/ru/space-station-14/departments/engineering/ @Ady4ik
+/src/ru/space-station-14/departments/engineering/proposals/ @Ady4ik
+/src/ru/space-station-14/departments/medical/ @Ady4ik
+/src/ru/space-station-14/departments/science/ @Ady4ik
+/src/ru/space-station-14/departments/science/proposals/ @Ady4ik
+/src/ru/space-station-14/departments/security/ @Ady4ik
+/src/ru/space-station-14/departments/security/proposals/ @Ady4ik
+/src/ru/space-station-14/departments/service/ @Ady4ik
+/src/ru/space-station-14/departments/service/proposals/ @Ady4ik
+/src/ru/space-station-14/departments/silicon/ @Ady4ik
+/src/ru/space-station-14/departments/silicon/proposals/ @Ady4ik
+/src/ru/space-station-14/mapping/ @Ady4ik
+/src/ru/space-station-14/mapping/guides/ @Ady4ik
+/src/ru/space-station-14/player-interaction/ @Ady4ik
+/src/ru/space-station-14/player-interaction/proposals/ @Ady4ik
+/src/ru/space-station-14/round-flow/ @Ady4ik
+/src/ru/space-station-14/round-flow/antagonists/ @Ady4ik
+/src/ru/space-station-14/round-flow/proposals/ @Ady4ik
+/src/ru/space-station-14/user-interface/ @Ady4ik
+/src/ru/space-station-14/user-interface/proposals/ @Ady4ik
+/src/ru/templates/ @Ady4ik
+/src/ru/wizden-staff/ @Ady4ik
+/src/ru/wizden-staff/maintainer/ @Ady4ik

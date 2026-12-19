@@ -1,0 +1,4668 @@
+{
+  "repository": "https://github.com/space-wizards/docs",
+  "commit": "e2497422b85f3e6f648234dd17439622642818ff",
+  "importedOn": "2026-12-18",
+  "license": "MPL-2.0",
+  "scope": "Полное дерево src/en/space-station-14 и пять документов о структуре, шаблонах и рассмотрении дизайн-документов. В репозитории хранится только русский перевод.",
+  "translationMethod": "Машинный перевод Google Translate с сохранением кода, структуры и ссылок; отдельная редактура отмечена у конкретных документов. edited не означает утверждение дизайна SS220.",
+  "documents": [
+    {
+      "source": "src/en/space-station-14/accessibility.md",
+      "translation": "src/ru/space-station-14/accessibility.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/accessibility.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "882acf52e08ada49d3f5ce97c0fec0335040c0242a6939a7cbaff269c967599a",
+      "originalAnchors": [
+        "accessibility"
+      ],
+      "headingLevels": [
+        1
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [
+        "warning"
+      ],
+      "tablePipes": [],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "src/en/space-station-14/admin-tools.md",
+      "translation": "src/ru/space-station-14/admin-tools.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/admin-tools.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "a8ef4dc63881a9f4ede07486352f624263d9086acaff2e5032179d4398ddb386",
+      "originalAnchors": [
+        "admin-tooling"
+      ],
+      "headingLevels": [
+        1
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [
+        "warning"
+      ],
+      "tablePipes": [],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "src/en/space-station-14/art.md",
+      "translation": "src/ru/space-station-14/art.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/art.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "657f64c380306faabde478dd9aba30c96a9d13bc538bdc75548188f3cd631cc9",
+      "originalAnchors": [
+        "art",
+        "theme--style",
+        "keep-it-grounded",
+        "contrast-between-boring-and-fantastical",
+        "the-future-never-looked-so-old",
+        "readability-and-game-sprites",
+        "technique",
+        "perspective",
+        "color",
+        "lighting",
+        "outlines",
+        "miscellaneous",
+        "technical-info",
+        "size",
+        "licensing",
+        "miscellaneous-1"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        3,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [
+        "warning",
+        "info"
+      ],
+      "tablePipes": [],
+      "inlineCodeSha256": "6c62344a4463fec6211abe2df97fccdb1fa98cce0651db29042ea6432de955dc"
+    },
+    {
+      "source": "src/en/space-station-14/characters-species.md",
+      "translation": "src/ru/space-station-14/characters-species.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/characters-species.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "758795f0414926cb2769edb4bf1ac905ac2c4e2772e963d7e4e34b8ef283eeb8",
+      "originalAnchors": [
+        "characterspecies"
+      ],
+      "headingLevels": [
+        1
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [
+        "warning"
+      ],
+      "tablePipes": [],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "src/en/space-station-14/combat.md",
+      "translation": "src/ru/space-station-14/combat.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/combat.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "56c240f81a8345be66c3d52fe51c5714b7654172a8623587b4fb06587661d1f1",
+      "originalAnchors": [
+        "combat-design-document",
+        "concept",
+        "intended-experience",
+        "responsibilities",
+        "desired-gameplay",
+        "undesired-gameplay"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [],
+      "tablePipes": [],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "src/en/space-station-14/core-design.md",
+      "translation": "src/ru/space-station-14/core-design.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/core-design.md",
+      "translationStatus": "edited",
+      "sourceSha256": "ec5eb679a22004e9960125db31cf178484b450be8f81cd1bd3f18955d04b951f",
+      "originalAnchors": [
+        "core-game-design",
+        "caveats",
+        "wizards-den",
+        "core-pillars",
+        "vanilla",
+        "stability",
+        "mechanics-over-rules",
+        "space-station-14",
+        "gameplay-pillars",
+        "core-pillars-1",
+        "chaotic-and-memorable-storytelling",
+        "be-whoever-whatever-you-want-to-be",
+        "teamwork-is-fun",
+        "an-unpredictable-world-of-interconnected-systems",
+        "a-richly-detailed-immersive-experience-in-the-frontiers-of-space",
+        "surreal-dark-comedy"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        1,
+        2,
+        3,
+        3,
+        3,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [],
+      "tablePipes": [],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "src/en/space-station-14/departments.md",
+      "translation": "src/ru/space-station-14/departments.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/departments.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "ce5f3896d33cdbb4be983cb77564f75e67802dc90586cb07dabbda0a5ae276bc",
+      "originalAnchors": [
+        "departments",
+        "gameplay-fantasyrole",
+        "department-mechanics"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [
+        "warning"
+      ],
+      "tablePipes": [],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "src/en/space-station-14/mapping.md",
+      "translation": "src/ru/space-station-14/mapping.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/mapping.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "95f3a39c606770787d7bc2cbd0cf55dee5e2102a577c347539017f8fc7a46e6d",
+      "originalAnchors": [
+        "mapping"
+      ],
+      "headingLevels": [
+        1
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [
+        "warning"
+      ],
+      "tablePipes": [],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "src/en/space-station-14/player-interaction.md",
+      "translation": "src/ru/space-station-14/player-interaction.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/player-interaction.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "1cc99b7c9e65556a836ae713dfa70a84eea2f844fef49ecc091fc31275560b3b",
+      "originalAnchors": [
+        "player-interactions",
+        "systemsmechanics-related-to-common-player-interactions-that-are-not-department-specific-if-its-not-specific-to-players-then-it-belongs-in-core-tech"
+      ],
+      "headingLevels": [
+        1,
+        2
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [
+        "warning"
+      ],
+      "tablePipes": [],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "src/en/space-station-14/roleplay-lore.md",
+      "translation": "src/ru/space-station-14/roleplay-lore.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/roleplay-lore.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "fbbffb3e29e189184a2bce81c1cc883e6025ca7c1e58956e4c787a02a8d65370",
+      "originalAnchors": [
+        "roleplaylore"
+      ],
+      "headingLevels": [
+        1
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [
+        "warning"
+      ],
+      "tablePipes": [],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "src/en/space-station-14/round-flow.md",
+      "translation": "src/ru/space-station-14/round-flow.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/round-flow.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "116c02cd488e51610fcc0609aae238a5c17a876dc8e37250956f314068da9964",
+      "originalAnchors": [
+        "round-flow"
+      ],
+      "headingLevels": [
+        1
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [
+        "warning"
+      ],
+      "tablePipes": [],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "src/en/space-station-14/user-interface.md",
+      "translation": "src/ru/space-station-14/user-interface.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/user-interface.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "f2493fa7d030b9e93dad1801907648289b5e987f6958aa8665ae86874831b327",
+      "originalAnchors": [
+        "user-interface"
+      ],
+      "headingLevels": [
+        1
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [
+        "warning"
+      ],
+      "tablePipes": [],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "src/en/space-station-14/user-interface/proposals/playtimereminders.md",
+      "translation": "src/ru/space-station-14/user-interface/proposals/playtimereminders.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/user-interface/proposals/playtimereminders.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "b4af0bd99489a4c0123034214756aa00f16648ff214858f36d23608e0f52e565",
+      "originalAnchors": [
+        "playtime-reminders",
+        "overview",
+        "background",
+        "features-to-be-added",
+        "game-design-rationale",
+        "roundflow--player-interaction",
+        "administrative--server-rule-impact-if-applicable",
+        "technical-considerations"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [],
+      "tablePipes": [
+        5,
+        5,
+        5
+      ],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "metadataCreditRows": [
+        {
+          "row": 2,
+          "value": " Bhijn & Myr "
+        }
+      ]
+    },
+    {
+      "source": "src/en/space-station-14/user-interface/proposals/statpanels.md",
+      "translation": "src/ru/space-station-14/user-interface/proposals/statpanels.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/user-interface/proposals/statpanels.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "a73c7c522167bd8c01a2381effd8506c31fc1bf8dccb618bab2a497096239073",
+      "originalAnchors": [
+        "diegetic-statpanels-aka-pda-statpanels",
+        "concept",
+        "ss13-statpanels",
+        "ss14-statpanels",
+        "what-if-i-lose-my-pda",
+        "what-if-i-dont-want-to-use-the-pda-programs-in-the-huds-corner",
+        "what-if-i-dont-want-to-see-this-ui-at-all",
+        "isnt-constant-access-to-programs-a-bit-overpowered",
+        "optional-admin-tabsprograms",
+        "optional-map-tab",
+        "optional-diegetic-game-settings",
+        "ui-mockup",
+        "tldr"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [
+        "warning"
+      ],
+      "tablePipes": [
+        4,
+        4,
+        4
+      ],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "metadataCreditRows": [
+        {
+          "row": 2,
+          "value": " ike709 "
+        }
+      ]
+    },
+    {
+      "source": "src/en/space-station-14/round-flow/antagonists.md",
+      "translation": "src/ru/space-station-14/round-flow/antagonists.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/round-flow/antagonists.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "bdbc947d14edd8d3afe5a338f3a83a0c97f22c8369eb291df428fa6d2512eb93",
+      "originalAnchors": [
+        "antagonist-design",
+        "design-pillars",
+        "just-a-spark",
+        "escalation",
+        "full-time-job",
+        "back-and-forth",
+        "discoverability",
+        "accessibility",
+        "fun-to-lose-against-or-as",
+        "antagonist-categories",
+        "lone-antagonist",
+        "team-antagonist",
+        "conversion-antagonist",
+        "antagonist-alignments",
+        "major",
+        "minor",
+        "neutral",
+        "assisting",
+        "pest",
+        "examples",
+        "nukies-major-team",
+        "blob-major-conversion",
+        "thief-neutral-solo"
+      ],
+      "headingLevels": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [
+        "warning"
+      ],
+      "tablePipes": [],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "src/en/space-station-14/round-flow/proposals/changeling.md",
+      "translation": "src/ru/space-station-14/round-flow/proposals/changeling.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/round-flow/proposals/changeling.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "d8a2876c91cb474bfdda16ba225ad06bc5f895b44e4a42dc2b2002d275956405",
+      "originalAnchors": [
+        "changeling-antagonist",
+        "overview",
+        "biomass",
+        "hunger",
+        "abilities",
+        "free-abilities",
+        "hivemind",
+        "stealth",
+        "stingers",
+        "minions",
+        "combat",
+        "required-changes"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [
+        "warning"
+      ],
+      "tablePipes": [
+        4,
+        4,
+        4
+      ],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "metadataCreditRows": [
+        {
+          "row": 2,
+          "value": " alzore_ (Discord)    "
+        }
+      ]
+    },
+    {
+      "source": "src/en/space-station-14/round-flow/proposals/cleanup-crew-gamemode.md",
+      "translation": "src/ru/space-station-14/round-flow/proposals/cleanup-crew-gamemode.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/round-flow/proposals/cleanup-crew-gamemode.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "dbf9b6b2f88bfe23f9d17e2979cfcdb91aa3157175daccf1930b5fa5d748d071",
+      "originalAnchors": [
+        "cleanup-crew",
+        "overview",
+        "intruders",
+        "scoring",
+        "map-saving-mechanic"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [
+        "warning"
+      ],
+      "tablePipes": [
+        4,
+        4,
+        4
+      ],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "metadataCreditRows": [
+        {
+          "row": 2,
+          "value": " mirrorcult "
+        }
+      ]
+    },
+    {
+      "source": "src/en/space-station-14/round-flow/proposals/departmental-economy.md",
+      "translation": "src/ru/space-station-14/round-flow/proposals/departmental-economy.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/round-flow/proposals/departmental-economy.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "d95b3edd12d44e58148bf7ef56f0ecefed217fc069c2d2e5d997d38922f4605f",
+      "originalAnchors": [
+        "departmental-economy",
+        "some-background",
+        "problems",
+        "solutions",
+        "departmental-funds",
+        "decentralized-recquisitions",
+        "departmental-selling-with-lockboxes",
+        "nt-research-funding--allocation",
+        "transfers--siphoning",
+        "concluding",
+        "potential-future-expansions"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        2,
+        3,
+        3,
+        4,
+        3,
+        3,
+        2,
+        2
+      ],
+      "codeBlocks": [
+        {
+          "language": "mermaid",
+          "sha256": "c7220bce9b3bb1ebf4173046490b29aa050b88ee51b6b421160741ede06ece16"
+        },
+        {
+          "language": "mermaid",
+          "sha256": "09cc504a5c3ae7bcf899e857ed403b15ed831b979b3b2b0522b69b86f733b5df"
+        }
+      ],
+      "admonitionKinds": [],
+      "tablePipes": [
+        4,
+        4,
+        4
+      ],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "metadataCreditRows": [
+        {
+          "row": 2,
+          "value": " mirrorcult "
+        }
+      ]
+    },
+    {
+      "source": "src/en/space-station-14/round-flow/proposals/game-director.md",
+      "translation": "src/ru/space-station-14/round-flow/proposals/game-director.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/round-flow/proposals/game-director.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "5291834730c054c36a14c0c9305c30a6c99338de5fcf90c52b195fd633107ded",
+      "originalAnchors": [
+        "game-director",
+        "overview",
+        "background",
+        "car-metaphor",
+        "basic-method",
+        "chaos---metrics-of-a-station",
+        "story---determines-a-series-of-chaos-goals",
+        "dynamic-game-modes",
+        "combatdynamic",
+        "calmdynamic",
+        "story-beats",
+        "metrics---estimate-the-existing-chaos-on-station",
+        "metrics-at-the-moment",
+        "events---have-a-predicted-effect-on-chaos",
+        "negative-events-increase-chaos",
+        "positive-events-reduce-chaos",
+        "game-director---pick-best-event-to-achieve-story-metrics",
+        "conclusion"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        3,
+        2,
+        2,
+        2,
+        3,
+        4,
+        4,
+        3,
+        2,
+        4,
+        2,
+        3,
+        3,
+        2,
+        1
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [
+        "warning"
+      ],
+      "tablePipes": [
+        4,
+        4,
+        4
+      ],
+      "inlineCodeSha256": "b58d1f028070e3a055836d92f2b7a55587bd1269456501af8fddf5acc5771b47",
+      "metadataCreditRows": [
+        {
+          "row": 2,
+          "value": " tom-leys (RecallSingularity) "
+        }
+      ]
+    },
+    {
+      "source": "src/en/space-station-14/round-flow/proposals/paradox-clone.md",
+      "translation": "src/ru/space-station-14/round-flow/proposals/paradox-clone.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/round-flow/proposals/paradox-clone.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "5446f53dfc54dbf737ca06d6f91eee6b098bf2721aaf731daf343bb6729abcde",
+      "originalAnchors": [
+        "paradox-clone",
+        "overview",
+        "goals",
+        "implementation-details",
+        "ghost-role-information",
+        "objectives",
+        "possible-optional-additions"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        2,
+        3,
+        3,
+        2
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [],
+      "tablePipes": [
+        4,
+        4,
+        4
+      ],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "metadataCreditRows": [
+        {
+          "row": 2,
+          "value": " Slartibartfast "
+        }
+      ]
+    },
+    {
+      "source": "src/en/space-station-14/round-flow/proposals/pizza-delivery-critter.md",
+      "translation": "src/ru/space-station-14/round-flow/proposals/pizza-delivery-critter.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/round-flow/proposals/pizza-delivery-critter.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "75b6d3266fb68dc4cede24f935f579d406a40c7c9daed2cfb82314a86fba0c99",
+      "originalAnchors": [
+        "arnolds-pizza-delivery-service",
+        "arnolds-pizza-needs-delivery-critters",
+        "overview",
+        "player-profiles",
+        "how-it-works",
+        "traitornukeops-gameplay"
+      ],
+      "headingLevels": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [
+        "warning"
+      ],
+      "tablePipes": [
+        4,
+        4,
+        4
+      ],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "metadataCreditRows": [
+        {
+          "row": 2,
+          "value": " FairlySadPanda "
+        }
+      ]
+    },
+    {
+      "source": "src/en/space-station-14/round-flow/proposals/revolutionaries-codeword-rework.md",
+      "translation": "src/ru/space-station-14/round-flow/proposals/revolutionaries-codeword-rework.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/round-flow/proposals/revolutionaries-codeword-rework.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "fbf8f92aef61e2e05029f5e0ebf4ec30a5b99b1de67406eb4f54c7ddf2a7fa1c",
+      "originalAnchors": [
+        "revolutionaries-rework",
+        "overview",
+        "breakdown",
+        "revolutionaries-gamemode-goals",
+        "new-revolutionaries-basic-layout",
+        "win-conditions",
+        "conversion",
+        "loyalty--loyalty-damage",
+        "revolutionary-codewords--lhp-damage",
+        "deconversion",
+        "death--lhp-damage",
+        "mindshields",
+        "revolutionary-items",
+        "generally-available-items",
+        "dead-drop-duffelbag--the-revolutionaries-uplink",
+        "dead-drop-items",
+        "tier-1",
+        "tier-2",
+        "tier-3",
+        "possible-expansions"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        3,
+        3,
+        2,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        2
+      ],
+      "codeBlocks": [
+        {
+          "language": "",
+          "sha256": "60d6b1fcfff9c032dfcd718dbd45fd602729a7eb3ea8271dc5c0588c42c1d20e"
+        },
+        {
+          "language": "",
+          "sha256": "be0e52057956e2be855a831a8d2be067e8c1cd7f6adf44e4cc850b8c036063c9"
+        },
+        {
+          "language": "",
+          "sha256": "1e2b16d0a00251a25b2ef745e6b892aca4ca6aaa156ac2578cdee77877b9c035"
+        },
+        {
+          "language": "",
+          "sha256": "664facedf51618fa74284defd8816a483887d810e01627e7f1aea6f409aa6414"
+        },
+        {
+          "language": "",
+          "sha256": "a65bc4c8b3faac71c050a989447c2b972adeed1d58780871c15cce05c86967f2"
+        }
+      ],
+      "admonitionKinds": [],
+      "tablePipes": [
+        4,
+        4,
+        4
+      ],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "metadataCreditRows": [
+        {
+          "row": 2,
+          "value": " SlamBamActionman<br>ScarKy0 "
+        }
+      ]
+    },
+    {
+      "source": "src/en/space-station-14/round-flow/proposals/rogue-drones.md",
+      "translation": "src/ru/space-station-14/round-flow/proposals/rogue-drones.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/round-flow/proposals/rogue-drones.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "488c03ac1602828da02d4fa531e8271499e3cab51cbf291c9de42ea33069909b",
+      "originalAnchors": [
+        "rogue-drones",
+        "background",
+        "overview",
+        "other-mechanics",
+        "lore",
+        "possible-future-ideas"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        3
+      ],
+      "codeBlocks": [
+        {
+          "language": "",
+          "sha256": "033661fab911fa70a6ab918f7a7896b5bd1ace22241f1b2d72f682d6c4804337"
+        }
+      ],
+      "admonitionKinds": [
+        "warning"
+      ],
+      "tablePipes": [
+        4,
+        4,
+        4
+      ],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "metadataCreditRows": [
+        {
+          "row": 2,
+          "value": " mirrorcult "
+        }
+      ]
+    },
+    {
+      "source": "src/en/space-station-14/round-flow/proposals/station-ecosystem.md",
+      "translation": "src/ru/space-station-14/round-flow/proposals/station-ecosystem.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/round-flow/proposals/station-ecosystem.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "e6af116dd021e7b4a2a18a4cf84d37581c76f5eeafdae26a5688a7d6f4913025",
+      "originalAnchors": [
+        "station-ecosystems-design",
+        "overview",
+        "background",
+        "design-pillars",
+        "ecology",
+        "food-glorious-food",
+        "critters-galore",
+        "role-interactions",
+        "notice-of-shipment-rejection"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [],
+      "tablePipes": [
+        4,
+        4,
+        4
+      ],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "metadataCreditRows": [
+        {
+          "row": 2,
+          "value": " Matz05, Willhelm53, Princess Cheeseballs"
+        }
+      ]
+    },
+    {
+      "source": "src/en/space-station-14/round-flow/proposals/tourists.md",
+      "translation": "src/ru/space-station-14/round-flow/proposals/tourists.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/round-flow/proposals/tourists.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "26d7129ff90e6aaad44884545d647d248a922b633d285878b1b2163cbac29d25",
+      "originalAnchors": [
+        "tourists",
+        "overview",
+        "background",
+        "gameplay",
+        "the-travel-camera--polaroid-camera",
+        "additional-changes",
+        "possible-expansions"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        2,
+        3,
+        2,
+        2
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [],
+      "tablePipes": [
+        4,
+        4,
+        4
+      ],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "metadataCreditRows": [
+        {
+          "row": 2,
+          "value": " SlamBamActionman* "
+        }
+      ]
+    },
+    {
+      "source": "src/en/space-station-14/round-flow/proposals/turf-war.md",
+      "translation": "src/ru/space-station-14/round-flow/proposals/turf-war.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/round-flow/proposals/turf-war.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "fcf2581a5d8b320d7fad3a29570af5d7cc43b8d99e9f6aacd060d48def44a20e",
+      "originalAnchors": [
+        "turf-war",
+        "abstract",
+        "goals",
+        "gameplay",
+        "inspirations"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [
+        "warning"
+      ],
+      "tablePipes": [
+        4,
+        4,
+        4
+      ],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "metadataCreditRows": [
+        {
+          "row": 2,
+          "value": " deltanedas "
+        }
+      ]
+    },
+    {
+      "source": "src/en/space-station-14/round-flow/antagonists/exterminator.md",
+      "translation": "src/ru/space-station-14/round-flow/antagonists/exterminator.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/round-flow/antagonists/exterminator.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "cb524d4b886e1213fa1682ecc1e33c102b6bbd20ac3465c421a2be0e535b0bb2",
+      "originalAnchors": [
+        "exterminator",
+        "abstract",
+        "goals",
+        "gameplay",
+        "components",
+        "endoskeleton",
+        "inspirations"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        3,
+        2
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [
+        "warning"
+      ],
+      "tablePipes": [
+        4,
+        4,
+        4
+      ],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "metadataCreditRows": [
+        {
+          "row": 2,
+          "value": " deltanedas "
+        }
+      ]
+    },
+    {
+      "source": "src/en/space-station-14/round-flow/antagonists/pursuer.md",
+      "translation": "src/ru/space-station-14/round-flow/antagonists/pursuer.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/round-flow/antagonists/pursuer.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "99d376b64a67c2bb638546a6d6bc9d21f387e65e2eea179f4d55cf785fdc0037",
+      "originalAnchors": [
+        "the-pursuer",
+        "overview",
+        "background",
+        "features-to-be-added",
+        "game-design-rationale",
+        "roundflow--player-interaction",
+        "administrative--server-rule-impact-if-applicable",
+        "further-developments",
+        "technical-considerations"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [],
+      "tablePipes": [
+        5,
+        5,
+        5
+      ],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "metadataCreditRows": [
+        {
+          "row": 2,
+          "value": " SlamBamActionman "
+        }
+      ]
+    },
+    {
+      "source": "src/en/space-station-14/round-flow/antagonists/space-ninja.md",
+      "translation": "src/ru/space-station-14/round-flow/antagonists/space-ninja.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/round-flow/antagonists/space-ninja.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "1987de70940e3976493b1f30c542a552152ed3d7e1f853ccec7a05a1dd40021b",
+      "originalAnchors": [
+        "space-ninja",
+        "overview",
+        "background",
+        "features",
+        "game-design-rationale",
+        "design-pillars",
+        "roundflow--player-interaction",
+        "administrative--server-rule-impact-if-applicable",
+        "technical-considerations"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        3,
+        2,
+        2,
+        2
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [],
+      "tablePipes": [],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "src/en/space-station-14/round-flow/antagonists/thief.md",
+      "translation": "src/ru/space-station-14/round-flow/antagonists/thief.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/round-flow/antagonists/thief.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "46cf78a54a763b38fb34160594a4fc65bb10d84215b3e9e9bddf696ad07894dd",
+      "originalAnchors": [
+        "minor-antagonist-thief",
+        "appearance",
+        "customizable-play-style",
+        "thief-goals",
+        "steal-the-item",
+        "steal-the-structure",
+        "steal-the-animal",
+        "collecting",
+        "expected-gameplay"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        2,
+        3,
+        2,
+        2,
+        2,
+        2
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [
+        "warning"
+      ],
+      "tablePipes": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "src/en/space-station-14/round-flow/antagonists/traitors.md",
+      "translation": "src/ru/space-station-14/round-flow/antagonists/traitors.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/round-flow/antagonists/traitors.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "55de111d9b3c34b7a5119bc4bc3e99b2fe97220eb0f5658e3a48ddd37141c856",
+      "originalAnchors": [
+        "traitors",
+        "overview",
+        "game-design-rationale",
+        "tools",
+        "tools-of-deception-blending-in",
+        "tools-of-stealth-evading-detection",
+        "tools-of-sabotage-bending-the-stations-assets-to-your-will",
+        "tools-of-violence-making-the-station-bleed",
+        "tools-of-utility-keeping-yourself-useful",
+        "tools-of-the-trade-being-unique",
+        "objectives",
+        "solo-antagonists",
+        "roundflow--player-interaction",
+        "administrative--server-rule-impact"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2,
+        2
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [],
+      "tablePipes": [
+        5,
+        5,
+        5
+      ],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "metadataCreditRows": [
+        {
+          "row": 2,
+          "value": " Princess Cheeseballs, Artistic Roomba, SlamBamActionMan "
+        }
+      ]
+    },
+    {
+      "source": "src/en/space-station-14/round-flow/antagonists/Wizard.md",
+      "translation": "src/ru/space-station-14/round-flow/antagonists/Wizard.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/round-flow/antagonists/Wizard.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "04c43ad261e613882572814ff2b9de05eb6a3f4df8f8ba474101c601cbb6668c",
+      "originalAnchors": [
+        "the-wizard",
+        "overview",
+        "background",
+        "ss13-history",
+        "ss13-issues",
+        "features-to-be-added",
+        "wizards-grimoire-and-wizcoin-breakdown",
+        "spellequipment-breakdown",
+        "spells-actions",
+        "event-spells",
+        "equipment-spells",
+        "wands",
+        "staves",
+        "other-equipment",
+        "the-wizards-den",
+        "game-design-rationale",
+        "roundflow--player-interaction",
+        "friendly-wizards",
+        "hiding-in-basespace-beginning-of-round-stalling",
+        "polymorphs",
+        "end-state",
+        "administrative--server-rule-impact-if-applicable",
+        "issues-with-previous-ss14-iterations",
+        "technical-considerations"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        4,
+        3,
+        4,
+        4,
+        4,
+        3,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        2,
+        3,
+        1
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [
+        "info"
+      ],
+      "tablePipes": [
+        4,
+        4,
+        4
+      ],
+      "inlineCodeSha256": "b8eec9f13ccf4e9032e49523714ef5e4fdffe9cf209cd2c774053d15754c2ddb",
+      "metadataCreditRows": [
+        {
+          "row": 2,
+          "value": " /tg/station, Citadel Station, and other various SS13 forks, Keron, ActiveMammmoth "
+        }
+      ]
+    },
+    {
+      "source": "src/en/space-station-14/round-flow/antagonists/Xenoborgs.md",
+      "translation": "src/ru/space-station-14/round-flow/antagonists/Xenoborgs.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/round-flow/antagonists/Xenoborgs.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "ef3ae949e667b2e14610bf88fe832f0bbf9f3d13bcab4c37faec8eed514c8b4a",
+      "originalAnchors": [
+        "xenoborgs",
+        "overview",
+        "background",
+        "shadow-factory",
+        "admeme",
+        "features-to-be-added",
+        "xenoborgs-1",
+        "mothership",
+        "mothership-core",
+        "xenoborg-modules",
+        "round-resolution",
+        "game-design-rationale",
+        "roundflow--player-interaction",
+        "administrative--server-rule-impact-if-applicable",
+        "technical-considerations"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [],
+      "tablePipes": [
+        4,
+        4,
+        4
+      ],
+      "inlineCodeSha256": "b8eec9f13ccf4e9032e49523714ef5e4fdffe9cf209cd2c774053d15754c2ddb",
+      "metadataCreditRows": [
+        {
+          "row": 2,
+          "value": " Samuka "
+        }
+      ]
+    },
+    {
+      "source": "src/en/space-station-14/player-interaction/accent-guidelines.md",
+      "translation": "src/ru/space-station-14/player-interaction/accent-guidelines.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/player-interaction/accent-guidelines.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "e5cbf08ac72bf3a225746d5f2397671d4f0897288fdfa3f2061b239192f78049",
+      "originalAnchors": [
+        "accent-guidelines",
+        "accent-definitions",
+        "ss14-accent-rules"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [],
+      "tablePipes": [],
+      "inlineCodeSha256": "8c6f9abd2df5c8b87258823629778b40b2dd45867fcfa61dc470ff5930bb4868"
+    },
+    {
+      "source": "src/en/space-station-14/player-interaction/cartridge-loaders.md",
+      "translation": "src/ru/space-station-14/player-interaction/cartridge-loaders.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/player-interaction/cartridge-loaders.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "1ff914b15c62a0ad2a833ee53719b6750213013ea446172824b5229fa6171056",
+      "originalAnchors": [
+        "cartridge-loaders",
+        "concepts",
+        "insertion",
+        "installation",
+        "activation",
+        "deactivation",
+        "event-relay",
+        "currently-relayed-events",
+        "background-programs",
+        "program-ui-fragments",
+        "homescreen-items"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        3,
+        3,
+        3
+      ],
+      "codeBlocks": [
+        {
+          "language": "yaml",
+          "sha256": "f0b139399af2dc37cbbb0e78a67964775b6ea2a942bebde8d017e3a629b03304"
+        },
+        {
+          "language": "",
+          "sha256": "30b29ab7fe5ccd54447e23b49b9d8720b3ddd16565cdfa1c4234366a34b701b3"
+        }
+      ],
+      "admonitionKinds": [
+        "danger"
+      ],
+      "tablePipes": [],
+      "inlineCodeSha256": "2aa5e3d86bef4f8d47c9681246038f25f96f171ceb7c2ccd41a2145307744811"
+    },
+    {
+      "source": "src/en/space-station-14/player-interaction/proposals/grid-inventory.md",
+      "translation": "src/ru/space-station-14/player-interaction/proposals/grid-inventory.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/player-interaction/proposals/grid-inventory.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "fbe55715350d4a413af76383f7e4a9e1cc97ee01bafb2bd199d587ca09d6bae5",
+      "originalAnchors": [
+        "grid-inventory",
+        "overview",
+        "storage-pains",
+        "grid-inventory-1",
+        "items",
+        "storage",
+        "a-brief-aside-about-slots"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [],
+      "tablePipes": [
+        4,
+        4,
+        4
+      ],
+      "inlineCodeSha256": "a69f24542589e60f06f8b4574b2887a1646a7b171c86e3839da55a4f15e0c84c",
+      "metadataCreditRows": [
+        {
+          "row": 2,
+          "value": " EmoGarbage "
+        }
+      ]
+    },
+    {
+      "source": "src/en/space-station-14/player-interaction/proposals/pda-messaging.md",
+      "translation": "src/ru/space-station-14/player-interaction/proposals/pda-messaging.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/player-interaction/proposals/pda-messaging.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "241e8f2669b92ff703c242be7f581b5785c2f8b035e8336e4eefce5b9ccbfe60",
+      "originalAnchors": [
+        "pda-messaging",
+        "what-this-adds-and-why",
+        "message-storage",
+        "one-active--multiple-inactive-server-model",
+        "sending-and-receiving-messages",
+        "users-list",
+        "optional-detomatix-pda-cartridge",
+        "optional-multiple-network-support",
+        "optional-channels-and-department-based-channels",
+        "optional-rds-messager-admin-management-console",
+        "optional-pai-as-a-chat-assistant",
+        "concerns",
+        "why-pda-messaging-over-plain-radio-would-this-upset-radio-balance-and-reduce-coms-over-radio",
+        "it-reduces-everyone-elses-situational-awareness-since-people-cant-see-all-radio-messages-anymore",
+        "why-not-use-fax"
+      ],
+      "headingLevels": [
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        5,
+        5,
+        5
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [
+        "warning"
+      ],
+      "tablePipes": [
+        4,
+        4,
+        4
+      ],
+      "inlineCodeSha256": "229b111224f5536441b78302497ad7ad84999ed40d1ca4267499cf198b7ef806",
+      "metadataCreditRows": [
+        {
+          "row": 2,
+          "value": " Julian & VasilisThePikachu "
+        }
+      ]
+    },
+    {
+      "source": "src/en/space-station-14/mapping/dungeons.md",
+      "translation": "src/ru/space-station-14/mapping/dungeons.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/mapping/dungeons.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "e1969a47abbadc700455d46f905f983f587c96e5bde41a992d5a6fadc025e6e3",
+      "originalAnchors": [
+        "dungeons",
+        "quickstart",
+        "how-it-works",
+        "dungeon-templates",
+        "dungeon-preset",
+        "dungeon-room-pack",
+        "dungeon-rooms",
+        "additional-notes",
+        "making-new-content",
+        "mapping-suggestions"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [],
+      "tablePipes": [],
+      "inlineCodeSha256": "ab5fc90a994bbad9667761ce46eec07652c57513ab7dcd625dafc1c22c8fafdb"
+    },
+    {
+      "source": "src/en/space-station-14/mapping/guidelines.md",
+      "translation": "src/ru/space-station-14/mapping/guidelines.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/mapping/guidelines.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "ef256ff80dc52d8afebd617684acb71f20fede79a9ea0cdfbe52d2dc6a86ee96",
+      "originalAnchors": [
+        "pr-guildlines",
+        "mapping-sins",
+        "ultra-wide-hallways",
+        "ways-to-fix",
+        "convert-to-a-parkway",
+        "abdundance-of-silvergold-tiles",
+        "ways-to-fix-1",
+        "just-change-the-theme",
+        "mapping-checklist",
+        "blacklist",
+        "item-checklist",
+        "command",
+        "bridge",
+        "vault",
+        "captains-quarters",
+        "head-of-personnels-office",
+        "security",
+        "brig-main-area",
+        "wardens-office",
+        "head-of-securitys-room",
+        "armory",
+        "perma-brig",
+        "detectives-room",
+        "courtroom",
+        "law-office",
+        "medical",
+        "medbay",
+        "chemistry",
+        "virology",
+        "chief-medical-officers-room",
+        "morgue",
+        "science",
+        "research-and-development",
+        "server-room",
+        "research-directors-room",
+        "robotics",
+        "supply",
+        "cargo-reception",
+        "cargo-bay",
+        "quartermasters-room",
+        "salvage",
+        "engineering",
+        "main-engineering",
+        "chief-engineers-room",
+        "ame",
+        "solars",
+        "singularity-engine",
+        "smes-power-banks",
+        "telecomms",
+        "atmospherics",
+        "service",
+        "kitchen",
+        "botany",
+        "bar",
+        "janitors-closet",
+        "misc",
+        "eva-storage",
+        "arrivals",
+        "chapel",
+        "library",
+        "maints",
+        "disposals",
+        "theater-room",
+        "tool-room",
+        "halls"
+      ],
+      "headingLevels": [
+        1,
+        1,
+        2,
+        3,
+        4,
+        2,
+        3,
+        4,
+        1,
+        2,
+        3,
+        2,
+        4,
+        4,
+        4,
+        4,
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        2,
+        4,
+        4,
+        4,
+        4,
+        2,
+        4,
+        4,
+        4,
+        4,
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        2,
+        4,
+        4,
+        4,
+        4,
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [
+        "warning"
+      ],
+      "tablePipes": [],
+      "inlineCodeSha256": "9b309203b7b4c8fefe67fa62c6a6a5a7cd1d2647af7fc3661367aa55c3f587bc"
+    },
+    {
+      "source": "src/en/space-station-14/mapping/guides/general-guide.md",
+      "translation": "src/ru/space-station-14/mapping/guides/general-guide.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/mapping/guides/general-guide.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "eb21ec8000bdf150de4bb5fc17bd005bba862780712843332b5ddf85c549053a",
+      "originalAnchors": [
+        "mapping",
+        "refresher",
+        "setup",
+        "with-development-environment",
+        "tools-build",
+        "without-development-environment",
+        "workflow",
+        "start-mapping",
+        "common-tools-and-commands",
+        "mapping-actions",
+        "multi-grid-and-multi-station-maps",
+        "taking-a-screenshot-of-your-station",
+        "running-your-map-for-the-first-time",
+        "opening-a-pr-and-getting-it-into-the-game",
+        "important",
+        "troubleshooting-and-faq",
+        "loading-your-map",
+        "im-getting-an-error-for-missing-prototypes",
+        "ive-recently-updated-and-getting-a-fatal-error--wont-load",
+        "content",
+        "map-checklists",
+        "tile-spawner",
+        "entity-spawner-and-placement",
+        "atmospherics",
+        "mapping-atmospherics-components",
+        "standard-pipe-colors",
+        "power",
+        "decals",
+        "palettes",
+        "warp-points-station-beacons-and-station-maps",
+        "naming-doors-and-editing-signs",
+        "vehicle-spawners",
+        "cameras",
+        "telecoms",
+        "machine-linking-multitool-blast-doors-conveyors-etc",
+        "cargo-shuttle",
+        "escape-pods",
+        "planets",
+        "mapping-standards",
+        "docking-ports--evac--escape",
+        "arrivals-dock",
+        "the-docking-arm"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        1,
+        2,
+        3,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        1,
+        2,
+        3,
+        3,
+        1,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      "codeBlocks": [
+        {
+          "language": "",
+          "sha256": "8147670d38e10dff47415e59c8990c156e9e01624f57fa1b876a3e86795ffe3d"
+        },
+        {
+          "language": "",
+          "sha256": "d15228c767a9582f56ceeabffde4c07d54c83c4bb80e2e600174cc5670106c9a"
+        }
+      ],
+      "admonitionKinds": [
+        "warning"
+      ],
+      "tablePipes": [],
+      "inlineCodeSha256": "5f1fe58e257b2dca9645f7dcf80f971d286a41cf2d4d7a764030b842378eb4cd"
+    },
+    {
+      "source": "src/en/space-station-14/departments/atmos.md",
+      "translation": "src/ru/space-station-14/departments/atmos.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/departments/atmos.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "e9711e3d6aee638cf5f503a756fcc63b805c6322b014dce51cab399794fa945c",
+      "originalAnchors": [
+        "atmospherics",
+        "concept",
+        "design-pillars",
+        "emergence-parts-of-a-whole",
+        "intuitive-and-inter-connected-simulation-quasi-realistic-simulation",
+        "mechanical-leading--learning",
+        "large-scope-effects",
+        "objectives",
+        "progression",
+        "roundstart",
+        "mid-round",
+        "late-round",
+        "mechanics",
+        "simulation",
+        "devices-partially-implemented",
+        "flow-based-processes-not-implemented-yet",
+        "reaction-based-processes-not-implemented-yet",
+        "flow-based-station-air-recirculation-not-implemented-yet"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        3,
+        3,
+        4,
+        3,
+        2,
+        2,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [
+        "info"
+      ],
+      "tablePipes": [],
+      "inlineCodeSha256": "acacc9b4e12a0c7c24f3072dd3901dc8f283bd9e7494ab4e613cebbfe0b2273a"
+    },
+    {
+      "source": "src/en/space-station-14/departments/cargo.md",
+      "translation": "src/ru/space-station-14/departments/cargo.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/departments/cargo.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "72c91d0e34f30430ae397622fa9dc0c1fc07e628eef4f314c8ae8a2b97438f29",
+      "originalAnchors": [
+        "cargo-department-design-document",
+        "concept",
+        "intended-experience",
+        "responsibilities",
+        "desired-gameplay",
+        "undesired-gameplay"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [],
+      "tablePipes": [],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "src/en/space-station-14/departments/command.md",
+      "translation": "src/ru/space-station-14/departments/command.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/departments/command.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "dcebd38c8ea5d13680cfa9e24488534b9145748192a28b8e42c1346ae7e7418f",
+      "originalAnchors": [
+        "command",
+        "concept",
+        "player-story",
+        "design-pillars",
+        "pillar_1",
+        "pillar_2",
+        "objectives",
+        "progression",
+        "flow",
+        "mechanics",
+        "mechanic_placeholder1",
+        "mechanic_placeholder2-not-implemented-yet"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [
+        "warning"
+      ],
+      "tablePipes": [],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "src/en/space-station-14/departments/engineering.md",
+      "translation": "src/ru/space-station-14/departments/engineering.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/departments/engineering.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "35739892a39a3258e8cb80c53beaf3d21cf9afdf7ec2f9eb4dd9c5ecead67d4b",
+      "originalAnchors": [
+        "engineering",
+        "concept",
+        "player-story",
+        "design-pillars",
+        "pillar_1",
+        "pillar_2",
+        "objectives",
+        "progression",
+        "flow",
+        "mechanics",
+        "mechanic_placeholder1",
+        "mechanic_placeholder2-not-implemented-yet"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [
+        "warning"
+      ],
+      "tablePipes": [],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "src/en/space-station-14/departments/medical.md",
+      "translation": "src/ru/space-station-14/departments/medical.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/departments/medical.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "90f8ccf4b26ba920d47ffa85569e0608da62ca90a5376c309e83017fbf5e9055",
+      "originalAnchors": [
+        "medical",
+        "concept",
+        "design-pillars",
+        "pillar-1-the-severity-of-wounds-should-match-the-danger-of-the-source",
+        "pillar-2-damage-shouldnt-just-be-flavor",
+        "pillar-3-treatment-should-be-reactive",
+        "pillar-4-medicine-should-be-interesting",
+        "pillar-5-information-is-a-resource",
+        "objectives"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [],
+      "tablePipes": [],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "src/en/space-station-14/departments/science.md",
+      "translation": "src/ru/space-station-14/departments/science.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/departments/science.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "626625521b68eace764382587d2c1369b9f0546047a75dca1075d87150013951",
+      "originalAnchors": [
+        "science",
+        "concept",
+        "player-story",
+        "design-pillars",
+        "pillar_1",
+        "pillar_2",
+        "objectives",
+        "progression",
+        "flow",
+        "mechanics",
+        "mechanic_placeholder1",
+        "mechanic_placeholder2-not-implemented-yet"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [
+        "warning"
+      ],
+      "tablePipes": [],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "src/en/space-station-14/departments/security.md",
+      "translation": "src/ru/space-station-14/departments/security.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/departments/security.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "5138dd2d6c050f54e834aa43b7925e5d9a7612bdd6ed2cdaa25d905b102092ec",
+      "originalAnchors": [
+        "security-department-design-document",
+        "concept",
+        "intended-experience",
+        "responsibilities",
+        "desired-gameplay",
+        "undesired-gameplay"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [],
+      "tablePipes": [],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "src/en/space-station-14/departments/service.md",
+      "translation": "src/ru/space-station-14/departments/service.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/departments/service.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "dfae17d7fbf7192102f0bee3e68d665d02d5d31645951ae2905e04fe5f7c17a7",
+      "originalAnchors": [
+        "service",
+        "concept",
+        "player-story",
+        "design-pillars",
+        "pillar_1",
+        "pillar_2",
+        "objectives",
+        "progression",
+        "flow",
+        "mechanics",
+        "mechanic_placeholder1",
+        "mechanic_placeholder2-not-implemented-yet"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [
+        "warning"
+      ],
+      "tablePipes": [],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "src/en/space-station-14/departments/silicon.md",
+      "translation": "src/ru/space-station-14/departments/silicon.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/departments/silicon.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "ecc787acec824a4d3da2fc1398f46ead1b4216719d12b4956497c4f3756ab8c7",
+      "originalAnchors": [
+        "silicons",
+        "concept",
+        "what-is-a-silicon",
+        "the-body",
+        "the-brain",
+        "what-is-not-a-silicon",
+        "design-pillars",
+        "1-silicons-are-artificial-constructs",
+        "2-laws-drive-silicon-behavior",
+        "3-silicons-are-neutral",
+        "4-silicons-are-specialized",
+        "mechanics",
+        "silicon-laws",
+        "law-updates-pending-design-document",
+        "law-synchronization-pending-design-document",
+        "exclusive-communication-channel",
+        "desired-gameplay",
+        "undesired-gameplay",
+        "intended-experience",
+        "interactions-with-the-science-department"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        3,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2
+      ],
+      "codeBlocks": [
+        {
+          "language": "",
+          "sha256": "fa1a66409f7fe83b40b00bf244119fafecf1e2d8fdce11105a242028debeb89e"
+        },
+        {
+          "language": "",
+          "sha256": "dd0fbb5e037f05daf91535294926e5b39b411250954ef1f0d391671777fde83a"
+        }
+      ],
+      "admonitionKinds": [],
+      "tablePipes": [],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "src/en/space-station-14/departments/silicon/proposals/lawset_modification.md",
+      "translation": "src/ru/space-station-14/departments/silicon/proposals/lawset_modification.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/departments/silicon/proposals/lawset_modification.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "3e891f618f03adcf3e4e46b4f9f0e66127ce8a0fa265d090e9a79ca22112532d",
+      "originalAnchors": [
+        "silicon-law-modification-design-doc",
+        "laws--lawsets",
+        "default-laws--law-changes",
+        "mechanisms-for-law-changes"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [],
+      "tablePipes": [
+        4,
+        4,
+        4
+      ],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "metadataCreditRows": [
+        {
+          "row": 2,
+          "value": " SolventMercury "
+        }
+      ]
+    },
+    {
+      "source": "src/en/space-station-14/departments/service/guidelines.md",
+      "translation": "src/ru/space-station-14/departments/service/guidelines.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/departments/service/guidelines.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "62802dd64ba8dfd4896de9509bd754cf6e434b8e44b34523217f3fcdbeb958f0",
+      "originalAnchors": [
+        "pr-guildlines"
+      ],
+      "headingLevels": [
+        1
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [
+        "warning"
+      ],
+      "tablePipes": [],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "src/en/space-station-14/departments/service/proposals/joker_roles.md",
+      "translation": "src/ru/space-station-14/departments/service/proposals/joker_roles.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/departments/service/proposals/joker_roles.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "549a861d43cdbeed867ec0e72c90c5bbd3aadf149f672fc23ce858b5392d7a10",
+      "originalAnchors": [
+        "joker-roles",
+        "overview",
+        "background",
+        "details",
+        "examples"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [],
+      "tablePipes": [
+        4,
+        4,
+        4
+      ],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "metadataCreditRows": [
+        {
+          "row": 2,
+          "value": " mith "
+        }
+      ]
+    },
+    {
+      "source": "src/en/space-station-14/departments/service/proposals/plant-genetics.md",
+      "translation": "src/ru/space-station-14/departments/service/proposals/plant-genetics.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/departments/service/proposals/plant-genetics.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "be18eb0dccfb2fe388c0a4a9f9aa942ff15aa934a70a4f987c4affc0c527703a",
+      "originalAnchors": [
+        "plant-genetics",
+        "overview",
+        "goals",
+        "gameplay",
+        "components",
+        "inspirations",
+        "requirements"
+      ],
+      "headingLevels": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [
+        "warning"
+      ],
+      "tablePipes": [
+        4,
+        4,
+        4
+      ],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "metadataCreditRows": [
+        {
+          "row": 2,
+          "value": " deltanedas "
+        }
+      ]
+    },
+    {
+      "source": "src/en/space-station-14/departments/service/proposals/theshued-librarian-gameplay.md",
+      "translation": "src/ru/space-station-14/departments/service/proposals/theshued-librarian-gameplay.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/departments/service/proposals/theshued-librarian-gameplay.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "35512a772d47bf96d9451916d80a1a98b3c4952d65cb0b487985c5b99f0ded81",
+      "originalAnchors": [
+        "librarian-gameplay",
+        "overview",
+        "design-pillars",
+        "sociality-is-the-key-to-success",
+        "multidisciplinary",
+        "non-deterministic",
+        "implementation",
+        "encrypted-books",
+        "gameplay-cycle",
+        "searching",
+        "researching",
+        "using"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        4,
+        4,
+        4
+      ],
+      "codeBlocks": [
+        {
+          "language": "",
+          "sha256": "5c8931bf2ba8e4160a3e42aa1f2ae846d7189c81e68684fd9e3145a06cac8aae"
+        }
+      ],
+      "admonitionKinds": [],
+      "tablePipes": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "inlineCodeSha256": "7bc0604b6a2bb4510b07394217c0b3942467cd8f7db144063a4638eb75b7fe69",
+      "metadataCreditRows": [
+        {
+          "row": 2,
+          "value": " TheShuEd "
+        }
+      ]
+    },
+    {
+      "source": "src/en/space-station-14/departments/security/proposals/genpop-prisoners.md",
+      "translation": "src/ru/space-station-14/departments/security/proposals/genpop-prisoners.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/departments/security/proposals/genpop-prisoners.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "4a6fcba203244752520dca7ceba8ed3e2bd2ad8fcff2873f7b71249c67f2eece",
+      "originalAnchors": [
+        "genpop-prisoners",
+        "design-goal",
+        "current-brig-experience",
+        "turnstiles",
+        "proposed-brig-experience---genpop",
+        "gameplay-implications"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [
+        "warning"
+      ],
+      "tablePipes": [
+        4,
+        4,
+        4
+      ],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "metadataCreditRows": [
+        {
+          "row": 2,
+          "value": " ike709 "
+        }
+      ]
+    },
+    {
+      "source": "src/en/space-station-14/departments/security/proposals/reduced-metagaming.md",
+      "translation": "src/ru/space-station-14/departments/security/proposals/reduced-metagaming.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/departments/security/proposals/reduced-metagaming.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "39860a3163d5bc8471da9627dfe18fb17e4f2362f1c3d96c0adc143b318722dc",
+      "originalAnchors": [
+        "reducing-metagaming",
+        "overview",
+        "background",
+        "security--resources",
+        "the-implant-problem",
+        "proposed-solution",
+        "the-pda--uplink-problem",
+        "proposed-solution-1",
+        "the-thief-gloves-problem",
+        "proposed-solution-2",
+        "the-thief-kit-problem",
+        "proposed-solution-3",
+        "the-disguised-items-problem",
+        "proposed-solution-4",
+        "the-contraband-usage-problem",
+        "proposed-solution-5",
+        "other-problems-that-have-prs-in-the-works",
+        "roundtype-problem",
+        "map-loot-problem",
+        "overly-suspicious-players"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        3,
+        2,
+        3,
+        2,
+        3,
+        2,
+        3,
+        2,
+        3,
+        2,
+        3,
+        2,
+        3,
+        2,
+        3,
+        3,
+        3
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [
+        "quote",
+        "quote",
+        "quote",
+        "quote",
+        "quote",
+        "quote",
+        "quote",
+        "quote",
+        "quote",
+        "quote",
+        "quote",
+        "quote",
+        "quote",
+        "quote",
+        "quote"
+      ],
+      "tablePipes": [
+        4,
+        4,
+        4
+      ],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "metadataCreditRows": [
+        {
+          "row": 2,
+          "value": " SlamBamActionman "
+        }
+      ]
+    },
+    {
+      "source": "src/en/space-station-14/departments/security/proposals/SecDog.md",
+      "translation": "src/ru/space-station-14/departments/security/proposals/SecDog.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/departments/security/proposals/SecDog.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "fce69bb0081a2d7c34a0490c1a8e703907141b4db96990e510d50c1134190ef6",
+      "originalAnchors": [
+        "secdog-unit-ghost-role",
+        "design-goal",
+        "secdog-officer-role",
+        "pros--abilities",
+        "cons",
+        "ability-breakdown",
+        "lunge",
+        "signal",
+        "no-slip-paws",
+        "secdog-inventory",
+        "secdog-items",
+        "other-notes"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        3,
+        4,
+        3
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [],
+      "tablePipes": [],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "src/en/space-station-14/departments/science/anomaly-cores.md",
+      "translation": "src/ru/space-station-14/departments/science/anomaly-cores.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/departments/science/anomaly-cores.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "eafc2a4fb6ee90121460ad741ded1d6beac9f4037446ef634ba0ceb028b92e84",
+      "originalAnchors": [
+        "anomaly-cores-and-the-gorilla-gauntlets",
+        "anomaly-cores",
+        "intended-gameplay",
+        "the-gorilla-gauntlets",
+        "intended-gameplay-1"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        3,
+        2,
+        3
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [
+        "info"
+      ],
+      "tablePipes": [
+        4,
+        4,
+        4
+      ],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "metadataCreditRows": [
+        {
+          "row": 2,
+          "value": " mirrorcult "
+        }
+      ]
+    },
+    {
+      "source": "src/en/space-station-14/departments/science/proposals/anomalous-research-update.md",
+      "translation": "src/ru/space-station-14/departments/science/proposals/anomalous-research-update.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/departments/science/proposals/anomalous-research-update.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "df43f46fa168d4089e1f3317648523d42a82a0baa8c77ff80ce05c668bb0270c",
+      "originalAnchors": [
+        "proposed-changes-to-anomalous-research",
+        "problem-statement",
+        "proposed-changes",
+        "other-considerations",
+        "benefits-of-the-proposed-changes"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [],
+      "tablePipes": [
+        4,
+        4,
+        4
+      ],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "metadataCreditRows": [
+        {
+          "row": 2,
+          "value": " chromiumboy   "
+        }
+      ]
+    },
+    {
+      "source": "src/en/space-station-14/departments/science/proposals/xenoarch-redux.md",
+      "translation": "src/ru/space-station-14/departments/science/proposals/xenoarch-redux.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/departments/science/proposals/xenoarch-redux.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "3eeacb69ff8acf95a9ef5e4a9290f998608986ef47729f11f07680eff3db1403",
+      "originalAnchors": [
+        "xenoarch-redux-3moarch",
+        "overview",
+        "background",
+        "randomness",
+        "lack-of-complexity",
+        "lack-of-progression",
+        "artifacts",
+        "activation-and-unlocking-nodes",
+        "equipment",
+        "analysis-console",
+        "handheld-scanner",
+        "artifexium",
+        "artifact-fragments",
+        "new-equipment",
+        "research-generation"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        3,
+        3,
+        3,
+        2,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [
+        "warning",
+        "info"
+      ],
+      "tablePipes": [
+        4,
+        4,
+        4
+      ],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "metadataCreditRows": [
+        {
+          "row": 2,
+          "value": " Thee EmoGarbage "
+        }
+      ]
+    },
+    {
+      "source": "src/en/space-station-14/departments/science/proposals/xenobio.md",
+      "translation": "src/ru/space-station-14/departments/science/proposals/xenobio.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/departments/science/proposals/xenobio.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "210876b1b66fda6314bbac8e93423c3f660388eed9248a728f95dfebfc41ffde",
+      "originalAnchors": [
+        "xenobiology-mutant-lab",
+        "overview",
+        "background",
+        "cell-collection",
+        "cellular-fusion",
+        "mutant-creation",
+        "mutant-care-and-growth",
+        "research"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [],
+      "tablePipes": [
+        4,
+        4,
+        4
+      ],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "metadataCreditRows": [
+        {
+          "row": 2,
+          "value": " EmoGarbage404 "
+        }
+      ]
+    },
+    {
+      "source": "src/en/space-station-14/departments/medical/chemistry.md",
+      "translation": "src/ru/space-station-14/departments/medical/chemistry.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/departments/medical/chemistry.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "f3c5b598009571da4043b4d7e13d8b37bf5c1aba26bfe00f53096fc2490369b9",
+      "originalAnchors": [
+        "chemistry",
+        "concept",
+        "design-pillars",
+        "pillar-1-chemistry-is-for-everyone",
+        "pillar-2-chemistry-is-not-a-loner-task",
+        "pillar-3-resource-management-reigns-supreme",
+        "pillar-4-chemistry-is-not-required",
+        "a-design-hypothesis",
+        "medical-supply",
+        "the-lab",
+        "what-medicines-are-there",
+        "basicprecursor-medicines",
+        "chemist-medicines",
+        "specialty-drugs"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [],
+      "tablePipes": [],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "src/en/space-station-14/departments/medical/guidelines.md",
+      "translation": "src/ru/space-station-14/departments/medical/guidelines.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/departments/medical/guidelines.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "0aa40f639119ba110088ba6d0326fc28c8218df4f0748cd3b158427b89c22245",
+      "originalAnchors": [
+        "pr-guidelines",
+        "making-a-medical-pr",
+        "prs-for-current-medical",
+        "prs-for-disco-meddebodying",
+        "prs-for-offmed"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        3,
+        3,
+        3
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [],
+      "tablePipes": [],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "src/en/space-station-14/departments/medical/medical-workgroup.md",
+      "translation": "src/ru/space-station-14/departments/medical/medical-workgroup.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/departments/medical/medical-workgroup.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "953f96dbd38db90f91645083a485385ce0ca7492f09442c5ba75d59eed61eeae",
+      "originalAnchors": [
+        "medical-work-group-document",
+        "overview",
+        "responsibiltiy-1-maintaining-current-medical-balance",
+        "responsibility-2-the-great-debodying-cleanup",
+        "1-removing-the-depdencency-of-all-systems-reliant-on-bodysystem-or-organ-code-in-favor-of-event-based-and-generic-systems",
+        "2-refactoring-and-cleaning-up-reagent-code-and-attached-reactive-systems",
+        "responsibility-3-disco-medoffmed",
+        "disco-med",
+        "offmed"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        3,
+        3,
+        4,
+        4,
+        3,
+        4,
+        4
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [],
+      "tablePipes": [],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "src/en/space-station-14/departments/engineering/engine-containment.md",
+      "translation": "src/ru/space-station-14/departments/engineering/engine-containment.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/departments/engineering/engine-containment.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "de0934b35e2fdce8ce9e062589a5e0b6bffdbee1b52fcb1138f42a4d983f2a9a",
+      "originalAnchors": [
+        "engine-containment-safeties",
+        "overview",
+        "background",
+        "the-safegaurds-in-question"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [],
+      "tablePipes": [
+        4,
+        4,
+        4
+      ],
+      "inlineCodeSha256": "4083e34585ad0861d46f5f236623a96c4bfe465236fd99b14de931e50acde3d6",
+      "metadataCreditRows": [
+        {
+          "row": 2,
+          "value": " Flareguy, CptJeanLuc "
+        }
+      ]
+    },
+    {
+      "source": "src/en/space-station-14/departments/engineering/pow3r.md",
+      "translation": "src/ru/space-station-14/departments/engineering/pow3r.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/departments/engineering/pow3r.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "73c250830a194e0fbc3ad1bcc99d38ab89a0b0b1d5b700c74adf4642d6436c0f",
+      "originalAnchors": [
+        "low-power-handling-pow3r",
+        "tldr",
+        "high-level",
+        "how-equipment-responds-to-power-shortages",
+        "power-storage-on-the-station",
+        "power-supply-wind-updown",
+        "power-limit-at-substations",
+        "apcs",
+        "glossary-for-swept",
+        "power-solving-strategies",
+        "batteryramppegsolver",
+        "graphwalksolver",
+        "network-nodes",
+        "basic-model",
+        "proper-proportional-distribution",
+        "cycle-handling",
+        "supply-ordering",
+        "hierarchical-power-distribution",
+        "distribution-priorities"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [],
+      "tablePipes": [],
+      "inlineCodeSha256": "81c5dcdca068b2c89cd1875f76b2094ab39b33bf1b2eebd6a01ab8752081d5fb"
+    },
+    {
+      "source": "src/en/space-station-14/departments/engineering/proposals/holodeck.md",
+      "translation": "src/ru/space-station-14/departments/engineering/proposals/holodeck.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/departments/engineering/proposals/holodeck.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "0419c82c43e3ce71b39dc24ad431cb37e7991b9ab7a147cbf4ab507a303f6a8d",
+      "originalAnchors": [
+        "the-holodeck-or-the-holography-laboratory",
+        "overview",
+        "background",
+        "gafaw-but-how"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [],
+      "tablePipes": [
+        4,
+        4,
+        4
+      ],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "metadataCreditRows": [
+        {
+          "row": 2,
+          "value": " CptJeanLuc "
+        }
+      ]
+    },
+    {
+      "source": "src/en/space-station-14/departments/engineering/proposals/machine-upgrading-rework.md",
+      "translation": "src/ru/space-station-14/departments/engineering/proposals/machine-upgrading-rework.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/departments/engineering/proposals/machine-upgrading-rework.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "6fd96e495e44b939666a93e5b3973484fb4a57202e30638170b1501883c1b639",
+      "originalAnchors": [
+        "machine-upgrading-rework",
+        "overview",
+        "rnd-integration",
+        "discoverability",
+        "balancing",
+        "discrete-upgrades",
+        "machine-parts",
+        "flatpacks-and-the-flatpacker"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        4,
+        4,
+        4,
+        2,
+        2,
+        2
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [
+        "warning"
+      ],
+      "tablePipes": [
+        4,
+        4,
+        4
+      ],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "metadataCreditRows": [
+        {
+          "row": 2,
+          "value": " EmoGarbage "
+        }
+      ]
+    },
+    {
+      "source": "src/en/space-station-14/departments/engineering/proposals/power-generation.md",
+      "translation": "src/ru/space-station-14/departments/engineering/proposals/power-generation.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/departments/engineering/proposals/power-generation.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "83c32a6f5f45b17b07de1e8a9a21f843bcfda4e3f7574206fcbc72f091c9bf57",
+      "originalAnchors": [
+        "a-core-pattern-for-power-generation",
+        "background",
+        "overview",
+        "round-start-power",
+        "stop-gap-power",
+        "main-power",
+        "beyond-main-power"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [
+        "warning"
+      ],
+      "tablePipes": [
+        4,
+        4,
+        4
+      ],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "metadataCreditRows": [
+        {
+          "row": 2,
+          "value": " tday93 "
+        }
+      ]
+    },
+    {
+      "source": "src/en/space-station-14/departments/engineering/proposals/signaller-rework.md",
+      "translation": "src/ru/space-station-14/departments/engineering/proposals/signaller-rework.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/departments/engineering/proposals/signaller-rework.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "357b6e87baed9e49bf7634124dd69725a9db21508dbda8718f0850386ce3c770",
+      "originalAnchors": [
+        "signaller-rework",
+        "overview",
+        "background",
+        "radio-transmission",
+        "transmitters-and-receivers",
+        "interacting-with-objects",
+        "gluing",
+        "example-setup",
+        "implementation",
+        "what-i-stole-from"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [
+        "warning"
+      ],
+      "tablePipes": [
+        4,
+        4,
+        4
+      ],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "metadataCreditRows": [
+        {
+          "row": 2,
+          "value": " deltanedas "
+        }
+      ]
+    },
+    {
+      "source": "src/en/space-station-14/departments/cargo/proposals/mail-delivery.md",
+      "translation": "src/ru/space-station-14/departments/cargo/proposals/mail-delivery.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/departments/cargo/proposals/mail-delivery.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "07b02b1b83e4884f86d4a77bff4efc85b59e80a0403684b46015e0fbecb76b6e",
+      "originalAnchors": [
+        "cargo-mail-delivery",
+        "overview",
+        "background",
+        "features-to-be-added",
+        "mail-teleporter",
+        "deliveries",
+        "letters",
+        "packages",
+        "fragile-deliveries",
+        "priority-mail",
+        "future-expansions",
+        "more-modifiers",
+        "game-design-rationale",
+        "roundflow--player-interaction"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        2,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        2,
+        2
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [],
+      "tablePipes": [
+        4,
+        4,
+        4
+      ],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "metadataCreditRows": [
+        {
+          "row": 2,
+          "value": " ScarKy0 "
+        }
+      ]
+    },
+    {
+      "source": "src/en/space-station-14/departments/cargo/proposals/salvage-postmortem.md",
+      "translation": "src/ru/space-station-14/departments/cargo/proposals/salvage-postmortem.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/departments/cargo/proposals/salvage-postmortem.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "6e4d5fb45d8ecbd328e35b3f2363f0136bdac7da493db5992b41a54bb3268bf6",
+      "originalAnchors": [
+        "why-are-we-here",
+        "which-mechanics-are-bad",
+        "feature-bloat",
+        "the-magnet",
+        "wrecks",
+        "debris",
+        "asteroids",
+        "vgroid",
+        "shuttles",
+        "bounties",
+        "expeds",
+        "where-does-that-leave-us",
+        "life-or-death-for-salvage"
+      ],
+      "headingLevels": [
+        2,
+        2,
+        3,
+        3,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [],
+      "tablePipes": [],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "src/en/space-station-14/departments/cargo/proposals/salvage-proposal.md",
+      "translation": "src/ru/space-station-14/departments/cargo/proposals/salvage-proposal.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/departments/cargo/proposals/salvage-proposal.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "7fedc42d568ba87f1803ff7fc6288f58cb2e6bc592fc50a7c5605facc444dc51",
+      "originalAnchors": [
+        "salvage",
+        "overview",
+        "background",
+        "round-progression",
+        "magnet--wrecks",
+        "mining-asteroid",
+        "expeditions",
+        "loot-and-rewards",
+        "mining-and-ores",
+        "treasure",
+        "scrap",
+        "department-resources",
+        "salvager-equipment",
+        "salvage-weapons",
+        "general-utility",
+        "blueprints"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [
+        "warning"
+      ],
+      "tablePipes": [
+        4,
+        4,
+        4
+      ],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "metadataCreditRows": [
+        {
+          "row": 2,
+          "value": " EmoGarbage, Emisse, Mirrorcult "
+        }
+      ]
+    },
+    {
+      "source": "src/en/space-station-14/departments/atmos/atmos-design-choices.md",
+      "translation": "src/ru/space-station-14/departments/atmos/atmos-design-choices.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/departments/atmos/atmos-design-choices.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "d425fc2f174777887c28dc86dbd6c760c289bec0238b2e4b81528de87a6b7f80",
+      "originalAnchors": [
+        "atmospherics-design-choices",
+        "realism-focused-gameplay",
+        "space-is-cold",
+        "black-boxes-and-obfuscated-mechanics",
+        "gas-reactions",
+        "implementation-details-and-gameplay",
+        "device-ordering"
+      ],
+      "headingLevels": [
+        1,
+        3,
+        4,
+        3,
+        4,
+        3,
+        4
+      ],
+      "codeBlocks": [
+        {
+          "language": "mermaid",
+          "sha256": "cf67109cec6e4fc162fd1a9ed8d1e00f40b4324b9bf681b531c38770f8f6befd"
+        }
+      ],
+      "admonitionKinds": [],
+      "tablePipes": [],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "src/en/space-station-14/departments/atmos/guidelines.md",
+      "translation": "src/ru/space-station-14/departments/atmos/guidelines.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/departments/atmos/guidelines.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "2cf7b41ed0b80bad5e879cc59e2476495bc36f1bc6c92d5934c7b5ba2c6427d8",
+      "originalAnchors": [
+        "pr-guidelines",
+        "general-coding-conventions",
+        "re-assertions",
+        "all-members-must-be-documented-regardless-of-access-level",
+        "subsystems-should-reside-in-their-own-partial-class",
+        "avoid-god-methods-when-possible",
+        "mathematical-derivations-must-be-properly-documented",
+        "new-additions-should-have-tests",
+        "performance-improvements-should-be-demonstrated-by-a-benchmark",
+        "do-not-hide-potential-numerical-instability-or-noise",
+        "large-features-or-processing-states-should-be-as-configurable-as-possible",
+        "dont-tack-on-major-features-to-an-existing-processing-state",
+        "atmospherics-logic-should-be-mindful-of-its-time-budget",
+        "reuse-memory-whenever-possible---avoid-allocating-on-the-heap-for-simulation"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "codeBlocks": [
+        {
+          "language": "csharp",
+          "sha256": "a2db5b7490a6c1d5124c7b2052b8ede8a51d117a4ee6ab383b6021046b58eab0"
+        },
+        {
+          "language": "csharp",
+          "sha256": "ddea1e618f90e2634172417c5084c56e4d67a4648147c3df8548e9a4f0dfc392"
+        },
+        {
+          "language": "csharp",
+          "sha256": "e6f78921cb91c8e49bec482ce6bd0a950025dbc7b46466b8b8cd9a6798f38607"
+        },
+        {
+          "language": "csharp",
+          "sha256": "c1f1587288005bcb8f4874ee82d8a16cad46b73076a621c9da50c9cdd9090756"
+        },
+        {
+          "language": "csharp",
+          "sha256": "9867176bb1963b42b4fc2eedaa945e87d7a0346cf07e3ad71a4e49f90ea4acd5"
+        },
+        {
+          "language": "csharp",
+          "sha256": "c15e3eb62df622d505cce914eb4b736e12ac64f3126e6736a4f4da16a34d4c21"
+        },
+        {
+          "language": "csharp",
+          "sha256": "1d367e86b92543c1391bbb37717e5aed93a83013c62f83e3f27206bdd8207abe"
+        }
+      ],
+      "admonitionKinds": [
+        "question"
+      ],
+      "tablePipes": [],
+      "inlineCodeSha256": "75580f0731c6c25da4f95446bf073c118467bd57c63e41eee3c72502d6db9821"
+    },
+    {
+      "source": "src/en/space-station-14/departments/atmos/proposals/atmos-rework.md",
+      "translation": "src/ru/space-station-14/departments/atmos/proposals/atmos-rework.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/departments/atmos/proposals/atmos-rework.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "777f700d9b44820e6413c4880ead671c28e3a7b41d7c763c020b9693aaa841b8",
+      "originalAnchors": [
+        "atmos-roadmap",
+        "background",
+        "proposal",
+        "core-changes",
+        "device-design-principles",
+        "faster-spacing",
+        "arguments-for-pros",
+        "new-stuff",
+        "wishlist"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        2,
+        3,
+        3,
+        4,
+        2,
+        2
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [
+        "warning"
+      ],
+      "tablePipes": [
+        4,
+        4,
+        4
+      ],
+      "inlineCodeSha256": "cc34823c2276c91d8dcc580e783aea3fd85dad2e3707a75a49fdf201d33ff91b",
+      "metadataCreditRows": [
+        {
+          "row": 2,
+          "value": " notafet "
+        }
+      ]
+    },
+    {
+      "source": "src/en/space-station-14/departments/atmos/proposals/inverse-pneumatic-valves.md",
+      "translation": "src/ru/space-station-14/departments/atmos/proposals/inverse-pneumatic-valves.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/departments/atmos/proposals/inverse-pneumatic-valves.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "60191e02d8e9432e0f7218b23cdadf0b0a40c3d1537116d7895165a48f1a8731",
+      "originalAnchors": [
+        "expand-pneumatic-valves-to-have-a-gui-and-inversible",
+        "overview",
+        "background",
+        "motivation"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [],
+      "tablePipes": [
+        4,
+        4,
+        4
+      ],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "metadataCreditRows": [
+        {
+          "row": 2,
+          "value": " Sinbiosis "
+        }
+      ]
+    },
+    {
+      "source": "src/en/space-station-14/departments/atmos/proposals/station-air-recirculation.md",
+      "translation": "src/ru/space-station-14/departments/atmos/proposals/station-air-recirculation.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/departments/atmos/proposals/station-air-recirculation.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "988a8296952814df228d1408691018a80ffa47aa82e9dbdaef2aa7c8d9b8ff2a",
+      "originalAnchors": [
+        "station-air-recirculation-hvac",
+        "background",
+        "proposal",
+        "the-problem",
+        "solution--core-changes",
+        "gas-life-cycle",
+        "the-gas-mixing-chamber",
+        "moving-away-from-high-pressure-infinite-gas",
+        "gas-miner-limitations",
+        "steps-for-the-implementation",
+        "required-core-system-changes",
+        "benefits-arguments-for-the-implementation",
+        "drawbacks-arguments-against-the-implementation",
+        "future-systems"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        4,
+        3,
+        3,
+        3,
+        3,
+        2
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [],
+      "tablePipes": [
+        4,
+        4,
+        4
+      ],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "metadataCreditRows": [
+        {
+          "row": 2,
+          "value": " ArtisticRoomba "
+        }
+      ]
+    },
+    {
+      "source": "src/en/space-station-14/core-tech/body.md",
+      "translation": "src/ru/space-station-14/core-tech/body.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/core-tech/body.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "a63818201f43af1802d3f124c703b05c7547bd9461d5988bb3d59cd8c6622712",
+      "originalAnchors": [
+        "body",
+        "top-level-overview",
+        "what-does-bodysystem-do",
+        "body-visuals-visualbodycomponent",
+        "what-do-organs-do",
+        "whats-missing"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        3,
+        2,
+        2
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [
+        "warning",
+        "note"
+      ],
+      "tablePipes": [],
+      "inlineCodeSha256": "c82e4ad7f85c6c7851a78506b5a06586baa4a1a08da4429f5a70bcbce5640dac"
+    },
+    {
+      "source": "src/en/space-station-14/core-tech/chemistry.md",
+      "translation": "src/ru/space-station-14/core-tech/chemistry.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/core-tech/chemistry.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "5b2e805bccd33d88abc85c3f0f23290095ae626eb4a4f0a32faf8abee17720bb",
+      "originalAnchors": [
+        "chemistry"
+      ],
+      "headingLevels": [
+        1
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [],
+      "tablePipes": [],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "src/en/space-station-14/core-tech/construction.md",
+      "translation": "src/ru/space-station-14/core-tech/construction.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/core-tech/construction.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "88e6e84605010c7dfec53176aa687c08270a81a0c5682d6cb14ccb8f7635e34a",
+      "originalAnchors": [
+        "construction",
+        "todo-index",
+        "the-construction-graph",
+        "nodes",
+        "nodes-and-entity-prototypes",
+        "actions",
+        "edges",
+        "completed-actions",
+        "conditions",
+        "steps",
+        "tool-step",
+        "material-step",
+        "component-step",
+        "tag-step",
+        "multiple-tags-step",
+        "containers",
+        "the-construction-graph-prototype",
+        "the-construction-recipe-prototype",
+        "initial-construction",
+        "construction-conditions",
+        "construction-menu",
+        "construction-ghosts",
+        "crafting"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        3,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        4,
+        3,
+        2,
+        4,
+        4,
+        2,
+        3,
+        3
+      ],
+      "codeBlocks": [
+        {
+          "language": "mermaid",
+          "sha256": "8127a47837cfc159aa5bf3900f60a4426687c1e9bceaf8abc95e73634a9ec000"
+        },
+        {
+          "language": "yaml",
+          "sha256": "2abe71b159a098085a55380ea3b3e7793ee230d072689942c079eead1e1ed377"
+        },
+        {
+          "language": "yaml",
+          "sha256": "b1224892f8972cabd7dc0fdb5920e6d7f6538f006795adbfca7d7ada69d5d3e1"
+        }
+      ],
+      "admonitionKinds": [
+        "info"
+      ],
+      "tablePipes": [],
+      "inlineCodeSha256": "386ed129665070d054d28fd5f67e1c0546a5b74e317cc5f948b78f4f8f0316d1"
+    },
+    {
+      "source": "src/en/space-station-14/core-tech/destructible.md",
+      "translation": "src/ru/space-station-14/core-tech/destructible.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/core-tech/destructible.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "ade09d8d554f6b9fb6b74962eb5b38b10d40c9b41c0516738139e3ded7461bdd",
+      "originalAnchors": [
+        "destructible",
+        "how-to-make-an-entity-destructible",
+        "how-to-add-a-new-destructible-trigger",
+        "how-to-add-a-new-destructible-behavior"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "codeBlocks": [
+        {
+          "language": "yaml=",
+          "sha256": "9e8ff105afc2f73e5e4c15ec17b5a64f9bfbb042733df2f2bebb3523f87d7ef8"
+        },
+        {
+          "language": "csharp=",
+          "sha256": "f5e3296f68eba19793c3bb79a2c115f66c05398cd75dab5951ea74c98ca6c6e8"
+        },
+        {
+          "language": "csharp=",
+          "sha256": "e21131055f2f704f309061689d9009418202b37f7c6d9aa5acc1323aaeab83b0"
+        }
+      ],
+      "admonitionKinds": [],
+      "tablePipes": [],
+      "inlineCodeSha256": "1ec650552a8bf5df61462197c65dbda3668d9cb480db18a340160fb748f1b7a3"
+    },
+    {
+      "source": "src/en/space-station-14/core-tech/device-network.md",
+      "translation": "src/ru/space-station-14/core-tech/device-network.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/core-tech/device-network.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "fa318671877b82f27dfca5a141ff8a950a3b41d2f1f441b84dc5c5993de39f6f",
+      "originalAnchors": [
+        "device-network",
+        "quick-overview",
+        "network-ids",
+        "network-connection-components",
+        "device-network-component",
+        "wireless-network-component",
+        "apc-network-component",
+        "wired-network-component",
+        "station-limited-network-component",
+        "device-network-requires-power-component",
+        "the-device-network-system",
+        "events",
+        "methods",
+        "the-network-payload-class",
+        "the-device-network-constants-class",
+        "standard-payload-constants",
+        "examples",
+        "sending-a-network-message",
+        "receiving-and-handling-a-network-message"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        2,
+        3,
+        3
+      ],
+      "codeBlocks": [
+        {
+          "language": "yaml=",
+          "sha256": "9b9b666e006968dc4dfa7cfeff00906c97f63b4f661321428571322c44f4dc89"
+        },
+        {
+          "language": "yaml=",
+          "sha256": "51026d3c50d95b27fdff347a9df8b9ecf4d84f050262b2a48aff4f54db693e6d"
+        },
+        {
+          "language": "yaml=",
+          "sha256": "cfef58068ac9cc21b7f7c002916efad66743149801fa0ad805617f432b974b6c"
+        },
+        {
+          "language": "yaml=",
+          "sha256": "8a39cbcd7dc96b73c827b8fe6f4b9424265d8830fc27ae03e1bc7f14d3225181"
+        },
+        {
+          "language": "yaml=",
+          "sha256": "075981863f235808b8d1298d517dcd71cdfe7ab9dde7fb5188d5466303a280ff"
+        },
+        {
+          "language": "yaml=",
+          "sha256": "03afe65641d6705e668776a583579d78e7767b816578044e85ad09cb7b8e5bc4"
+        },
+        {
+          "language": "csharp=",
+          "sha256": "50165a85b50c79df73eaeed53f844d1123484b7e685c37329e6674e1ddb900c2"
+        },
+        {
+          "language": "csharp=",
+          "sha256": "300aea3227b0b78a973ea719d62b08dd1a8cc3b1c25464f4732aeca4cb26048a"
+        },
+        {
+          "language": "csharp=",
+          "sha256": "c335e149904794b7aee0f1834c55523d32fb787c5cedcc048063c1788f8f5f23"
+        }
+      ],
+      "admonitionKinds": [
+        "warning",
+        "danger",
+        "danger"
+      ],
+      "tablePipes": [],
+      "inlineCodeSha256": "56f707856151cdfe3ee6260d679bd7f7564a0fe7d1eeb07e1740fd600ff2be8c"
+    },
+    {
+      "source": "src/en/space-station-14/core-tech/entity-tables.md",
+      "translation": "src/ru/space-station-14/core-tech/entity-tables.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/core-tech/entity-tables.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "70336ed5b731168563b5fb6aba93e69c7007a2471d724b8d51c44f879c35ab54",
+      "originalAnchors": [
+        "entity-tables",
+        "usage",
+        "example-syntax",
+        "entitytableselectors",
+        "common-variables",
+        "entselector",
+        "noneselector",
+        "allselector",
+        "groupselector",
+        "nestedselector",
+        "valueselectors",
+        "numberselectors",
+        "constantnumberselector",
+        "rangenumberselector",
+        "custom-selectors"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        3,
+        4,
+        4,
+        2
+      ],
+      "codeBlocks": [
+        {
+          "language": "yaml",
+          "sha256": "f706d6692c9361be71192f7b83d5be2b4c69f1adbb52070b0800e5fa65f57a08"
+        },
+        {
+          "language": "yaml",
+          "sha256": "3ec01343e672378702e1872f85a9ba90b064d4e3c6191a657e112b8302324ed5"
+        },
+        {
+          "language": "yml",
+          "sha256": "2a1b921c9fc30241d7d3ac79682907cd16a1db96b3d388d5f765223cfd570db4"
+        },
+        {
+          "language": "yml",
+          "sha256": "ce706d4564e732f0e950b1a85cc9d4f5563593188f4b0e688e917ff947881a76"
+        },
+        {
+          "language": "yml",
+          "sha256": "665469ae9d66692c6eedec61d044a1a92664b386ebfcdfa4c0a1f3e1114bdc30"
+        },
+        {
+          "language": "yml",
+          "sha256": "b91610bcf92efe0e63d3a8803664e712b3dbba60ffbe59a63796e8823e501d7b"
+        },
+        {
+          "language": "yml",
+          "sha256": "d9032f2b6d725d7a93c6e2e1aced125b88fcc610b34a0bb87cb5c8aedade48f6"
+        },
+        {
+          "language": "yml",
+          "sha256": "1f466a7fef96b320cbfff270dcec20c8a83ff579b9ac0e63da7d88237e8044d8"
+        },
+        {
+          "language": "yml",
+          "sha256": "a76860d95ba9685e5c57f238da9b456bc08c9e0604000977a1a94f533852255c"
+        }
+      ],
+      "admonitionKinds": [
+        "warning"
+      ],
+      "tablePipes": [],
+      "inlineCodeSha256": "73a217881a6317b5c6eaabb9f7d16502e388693c3a08289d39c9cda2361f8f52"
+    },
+    {
+      "source": "src/en/space-station-14/core-tech/node-networks.md",
+      "translation": "src/ru/space-station-14/core-tech/node-networks.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/core-tech/node-networks.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "f8cae41bc0c1d05f56edf30513faa6ac4a59e6532701d725fe9eb55153402889",
+      "originalAnchors": [
+        "node-networks",
+        "nodecontainer--the-component-in-entities-that-interact-with-the-node-system",
+        "node-subclasses--defines-connectivity-between-itself-and-other-nodes",
+        "inodegroup--represents-a-connected-group-of-nodes-and-contains-group-behaviour",
+        "nodegroupfactorycs--creates-inodegroups-for-nodes-and-houses-the-nodegroupid-enum",
+        "appendix-some-power-group-ids"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "codeBlocks": [
+        {
+          "language": "yml",
+          "sha256": "2223f01208c53fd15f8d3088c83019ab665a1846e80066fc240fabf992578c69"
+        }
+      ],
+      "admonitionKinds": [],
+      "tablePipes": [],
+      "inlineCodeSha256": "ad035a40e1898a2d755efbf03b16c2b3bd8090334e16f154197304ac2cba28e6"
+    },
+    {
+      "source": "src/en/space-station-14/core-tech/npcs.md",
+      "translation": "src/ru/space-station-14/core-tech/npcs.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/core-tech/npcs.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "e1b3e68310b7663e950d95089d29055bfecf4095578b755024b2e618119b679f",
+      "originalAnchors": [
+        "npcs",
+        "quick-start",
+        "blackboard",
+        "planning",
+        "tasks",
+        "updates",
+        "collision-avoidance",
+        "pathfinder",
+        "graph",
+        "portals",
+        "pathfinding",
+        "commands"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        2
+      ],
+      "codeBlocks": [
+        {
+          "language": "yaml",
+          "sha256": "732cea7f85cb40aef36e2999a4a4a28c1ac6cc810eff6d886ca6024967452f9f"
+        }
+      ],
+      "admonitionKinds": [],
+      "tablePipes": [],
+      "inlineCodeSha256": "cb703eea8c60d7755367132636c745e6a155712b37385e951db1c3c8e794760e"
+    },
+    {
+      "source": "src/en/space-station-14/core-tech/planet.md",
+      "translation": "src/ru/space-station-14/core-tech/planet.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/core-tech/planet.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "c89da6b248fd395193edd712ba25d7b4c3268560db4d569fbc16b35245f06cde",
+      "originalAnchors": [
+        "lighting",
+        "enlarged-light-target",
+        "rooves",
+        "tile-emissions",
+        "blur",
+        "sun-shadows",
+        "final-note"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [],
+      "tablePipes": [],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "src/en/space-station-14/core-tech/chemistry/metabolism.md",
+      "translation": "src/ru/space-station-14/core-tech/chemistry/metabolism.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/core-tech/chemistry/metabolism.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "157cd6d817145462ebb448d74e3b1136f4c0b818b448133c26a152999ec0c604",
+      "originalAnchors": [
+        "metabolism",
+        "organs--metabolizers",
+        "species"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2
+      ],
+      "codeBlocks": [
+        {
+          "language": "yml",
+          "sha256": "d7ecbf59751e5e203b5e3eb624fba28c83975628a796f9d75bd612dc70477c09"
+        },
+        {
+          "language": "yml",
+          "sha256": "f0b3d00d9420e0cace14e4b12b5154c3371dcd638d5be445747b2eb10dad15da"
+        }
+      ],
+      "admonitionKinds": [],
+      "tablePipes": [],
+      "inlineCodeSha256": "0e45ee234b0f18a89211f9fd0c2247bd8d48752f7291737115775e08eaf3a666"
+    },
+    {
+      "source": "src/en/space-station-14/core-tech/chemistry/reactions.md",
+      "translation": "src/ru/space-station-14/core-tech/chemistry/reactions.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/core-tech/chemistry/reactions.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "cf35fef3341a10901b2fbae88880cbbecd2bff0cf9227ff22436b76b11b1f954",
+      "originalAnchors": [
+        "reactions"
+      ],
+      "headingLevels": [
+        1
+      ],
+      "codeBlocks": [
+        {
+          "language": "yaml",
+          "sha256": "203d124bbc99cad6fb86a1c72f3f689bd203a23cd000c179607f16a33a2cc0b8"
+        },
+        {
+          "language": "yaml",
+          "sha256": "27180ea288d18b7775e283474347c4403aca81179e919458ed1d6ae54bb03e2a"
+        }
+      ],
+      "admonitionKinds": [],
+      "tablePipes": [],
+      "inlineCodeSha256": "2972d99333a2c0e4a709a75292840513d95c4c8aa36d8d13975fd27f1f5a085d"
+    },
+    {
+      "source": "src/en/space-station-14/core-tech/chemistry/reagents.md",
+      "translation": "src/ru/space-station-14/core-tech/chemistry/reagents.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/core-tech/chemistry/reagents.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "f37fe9c82624dfb34d58808e92ff9fe58f15ace73939fc7414dfa71a682f2639",
+      "originalAnchors": [
+        "reagents",
+        "example-of-reagent-definition",
+        "reagent-effects--conditions"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2
+      ],
+      "codeBlocks": [
+        {
+          "language": "yaml",
+          "sha256": "27c272636e985a0c091b131ddb7a0d76cdce234b5af08038d842b452397e2453"
+        },
+        {
+          "language": "yml",
+          "sha256": "c091506945ece8bf920837060465244f20ee4f4d16ed340f717c869cda279f45"
+        }
+      ],
+      "admonitionKinds": [],
+      "tablePipes": [],
+      "inlineCodeSha256": "4bcaad4cafd9bcc6de92f8eb15bb0e1129e1f599e7c1b400e62e1c2abdebf5b4"
+    },
+    {
+      "source": "src/en/space-station-14/core-tech/chemistry/solution-containers.md",
+      "translation": "src/ru/space-station-14/core-tech/chemistry/solution-containers.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/core-tech/chemistry/solution-containers.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "67fdbb310787f54b0306839c9cc4f7e7e03a8b70a3dc182cc7426da997eafad8",
+      "originalAnchors": [
+        "solution-containers",
+        "capabilities-and-specifying-target-solution",
+        "example-of-solution"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2
+      ],
+      "codeBlocks": [
+        {
+          "language": "yaml",
+          "sha256": "10c61b78ae3d6e1d3e6bc3f920f7cb3765f6b7b945c6c9007fa90f15086cc760"
+        },
+        {
+          "language": "yaml",
+          "sha256": "939d9e6b429785c3521c2a7f58e80c8b64b849cc89b1e7755f57fd06b219759a"
+        },
+        {
+          "language": "yaml",
+          "sha256": "8c5023669ccb906fdea206f90c3ddad2a5486f5219162c9dfcd114ec60b30291"
+        }
+      ],
+      "admonitionKinds": [],
+      "tablePipes": [],
+      "inlineCodeSha256": "63ee990a4e2bafae92bcd51a9623c7c5eca2d6414e5ca0eede61459b0ea89563"
+    },
+    {
+      "source": "src/en/space-station-14/core-design/design-principles.md",
+      "translation": "src/ru/space-station-14/core-design/design-principles.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/core-design/design-principles.md",
+      "translationStatus": "edited",
+      "sourceSha256": "54e0203982aa2449c2ef1f376e8387c69b502c889afdbdb3cdf30a10c775495c",
+      "originalAnchors": [
+        "design-principles",
+        "chaos",
+        "seriously-silly",
+        "dynamic-environment",
+        "intuitive-and-inter-connected-simulation",
+        "player-interaction",
+        "player-agency"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [
+        "warning"
+      ],
+      "tablePipes": [],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "src/en/space-station-14/character-species/guidelines.md",
+      "translation": "src/ru/space-station-14/character-species/guidelines.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/character-species/guidelines.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "97d1555da110a530399cf9aabd6d4087f96acb78bc7aa0f683598892a711c197",
+      "originalAnchors": [
+        "species-guidelines",
+        "why-these-guidelines-exist",
+        "the-golden-rule",
+        "porting-from-ss13-and-ss14-downstreams",
+        "rules-summary",
+        "rules-details",
+        "rule-1-a-distinct-identity",
+        "rule-2-new-design",
+        "rule-3-balance",
+        "rule-3a-combat-impact",
+        "rule-3b-job-impact",
+        "rule-4-speciesism-and-otherwise-encouraging-rule-breaking",
+        "rule-5-deliberately-challenging-species",
+        "rule-6-admin-burden",
+        "rule-7-technical-feasibility",
+        "rule-8-circumvention-of-intentional-game-design",
+        "rule-8a-no-circumvention-of-important-game-design",
+        "rule-8b-equivalency-when-circumventing-less-important-game-design",
+        "rule-9-overpowered-species-with-critical-flaws",
+        "rule-10-accessibility",
+        "what-to-do-if-your-species-is-declined",
+        "submit-to-a-downstream-instead",
+        "create-a-subspecies-via-markings",
+        "create-the-sprites-and-sound-effects-anyway",
+        "collaborate-and-try-again",
+        "modifying-species-after-introduction",
+        "change-mechanics-not-design-when-possible",
+        "have-a-clear-goal",
+        "work-with-the-players",
+        "removal-of-a-species-outright-should-be-rare"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        3,
+        3,
+        3,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        3,
+        3,
+        1,
+        2,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [],
+      "tablePipes": [],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "src/en/space-station-14/character-species/proposals/vulpkanin.md",
+      "translation": "src/ru/space-station-14/character-species/proposals/vulpkanin.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/character-species/proposals/vulpkanin.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "7a72f301e899b0f77e3fa9b2e4008682c3eab1b432ac9f972a70d0c8b64f8284",
+      "originalAnchors": [
+        "vulpkanin-species",
+        "overview",
+        "background",
+        "design",
+        "core-visual-elements",
+        "species-features",
+        "leaping",
+        "high-level-of-customization",
+        "cold-adaption",
+        "carnivore-diet",
+        "messy-drinkers"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        2,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [],
+      "tablePipes": [
+        4,
+        4,
+        4
+      ],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "metadataCreditRows": [
+        {
+          "row": 2,
+          "value": " ScarKy0 "
+        }
+      ]
+    },
+    {
+      "source": "src/en/space-station-14/art/displacement-maps.md",
+      "translation": "src/ru/space-station-14/art/displacement-maps.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/space-station-14/art/displacement-maps.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "826cd60ba57936fb960c9921e0814f7ef71c066638e563b67285995bd723c818",
+      "originalAnchors": [
+        "displacement-maps",
+        "displacement-map-format",
+        "actual-shader",
+        "displacement-rsi-load-parameters",
+        "aseprite-scripts"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "codeBlocks": [
+        {
+          "language": "json",
+          "sha256": "eb4dc9e417a1521f7c1d774a584e281231d66ff6d93b7a4f0a890dbb9cbc606d"
+        }
+      ],
+      "admonitionKinds": [],
+      "tablePipes": [],
+      "inlineCodeSha256": "9665a73b6297a9ac53b6a29c00499cc46326cfb9bc02e0d6b7ce3192b99ed004"
+    },
+    {
+      "source": "src/en/general-development/game-area-design-doc.md",
+      "translation": "src/ru/general-development/game-area-design-doc.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/general-development/game-area-design-doc.md",
+      "translationStatus": "edited",
+      "sourceSha256": "9ead9b82cf204f2ed5f9c3baf2947f819fa86a73b215b5d2c11a041224d5b671",
+      "originalAnchors": [
+        "game-area-design-documents--template",
+        "template",
+        "document-name",
+        "concept",
+        "intended-experience",
+        "responsibilities",
+        "desired-gameplay",
+        "undesired-gameplay"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [],
+      "tablePipes": [],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "src/en/templates/department-design-template.md",
+      "translation": "src/ru/templates/department-design-template.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/templates/department-design-template.md",
+      "translationStatus": "edited",
+      "sourceSha256": "ada398c7314d8e2e28dd1b73d5787aa68d0cd3b98885cdd3bb7821a5cd71b286",
+      "originalAnchors": [
+        "department-name",
+        "concept",
+        "player-story",
+        "design-pillars",
+        "pillar_1",
+        "pillar_2",
+        "objectives",
+        "progression",
+        "flow",
+        "mechanics",
+        "mechanic_placeholder1",
+        "mechanic_placeholder2-not-implemented-yet"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [],
+      "tablePipes": [],
+      "inlineCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "src/en/wizden-staff/maintainer/design-doc-procedure.md",
+      "translation": "src/ru/wizden-staff/maintainer/design-doc-procedure.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/wizden-staff/maintainer/design-doc-procedure.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "96c5ca174e52c2dd90d143d413cf18fdec5a869ad8f0422b142b96c5de5e114d",
+      "originalAnchors": [
+        "docs-pr-review-procedure",
+        "pushing-to-the-docs-repo",
+        "non-design-doc-reviews",
+        "design-docs-overview",
+        "proposal-doc-submission",
+        "playtest",
+        "how-to-run-a-playtest",
+        "implementation-doc-approval",
+        "reference-doc-approval",
+        "updating-reference-documents"
+      ],
+      "headingLevels": [
+        1,
+        3,
+        3,
+        2,
+        3,
+        3,
+        4,
+        3,
+        3,
+        4
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [
+        "tip",
+        "warning",
+        "warning",
+        "tip",
+        "tip",
+        "warning"
+      ],
+      "tablePipes": [],
+      "inlineCodeSha256": "ca4581b78b78519bf588ca2622294520dbed8c6a06365e585195a8ddd0fcbdb0"
+    },
+    {
+      "source": "src/en/templates/proposal.md",
+      "translation": "src/ru/templates/proposal.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/templates/proposal.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "8bbecbb671c11e7f9635f6e84335d90489a49f23bcadfab3584014a141a3f59a",
+      "originalAnchors": [
+        "short-properly-capitalized-title",
+        "overview",
+        "background",
+        "design-pillars",
+        "game-mechanics--features",
+        "game-design-rationale",
+        "playtesting"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [
+        "tips",
+        "info",
+        "info",
+        "info",
+        "info"
+      ],
+      "tablePipes": [
+        4,
+        4,
+        4
+      ],
+      "inlineCodeSha256": "36e114e430d01146e1bf277424cf398e5116bb79e068be5d233cc0d53d454ea6",
+      "metadataCreditRows": [
+        {
+          "row": 2,
+          "value": " your names here "
+        }
+      ]
+    },
+    {
+      "source": "src/en/general-development/feature-proposals.md",
+      "translation": "src/ru/general-development/feature-proposals.md",
+      "url": "https://github.com/space-wizards/docs/blob/e2497422b85f3e6f648234dd17439622642818ff/src/en/general-development/feature-proposals.md",
+      "translationStatus": "machine-draft",
+      "sourceSha256": "a77e7f4a5d4cd8e33cbfeeaaa60253e833a18bc912be56964c7ca480b020fa86",
+      "originalAnchors": [
+        "feature-proposals",
+        "how-do-i-make-a-proposal",
+        "no-as-in-what-is-a-design-doc",
+        "does-my-idea-really-need-a-design-doc",
+        "what-happens-after-i-submit-the-proposal",
+        "what-if-the-maintainer-that-reviewed-the-document-becomes-unvailable",
+        "how-do-i-playtest",
+        "prototype-upload",
+        "experimental-branch",
+        "downstream-playtest",
+        "what-happens-after-the-playtest",
+        "what-happens-after-implementation"
+      ],
+      "headingLevels": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        3,
+        2,
+        3,
+        3,
+        3,
+        2,
+        2
+      ],
+      "codeBlocks": [],
+      "admonitionKinds": [
+        "tip",
+        "warning",
+        "tip"
+      ],
+      "tablePipes": [],
+      "inlineCodeSha256": "0d3359dacabd0f8794d54dde799c82caec6196b96f661bb2c74b823c34189014"
+    }
+  ],
+  "assets": [
+    {
+      "path": "src/ru/space-station-14/user-interface/proposals/media/playtime-reminder-mockup.png",
+      "upstreamPath": "src/en/space-station-14/user-interface/proposals/media/playtime-reminder-mockup.png",
+      "sha256": "108a07557f6600d0370e60084de49b0b87e538a11f4870f4f617f9f2bab4f17e"
+    },
+    {
+      "path": "src/ru/assets/images/grid-inventory/in-game.png",
+      "upstreamPath": "src/en/assets/images/grid-inventory/in-game.png",
+      "sha256": "19ef71056c3a73923387e00c7ca15c6174ddc992f03a6a5b03e131181f4de716"
+    },
+    {
+      "path": "src/ru/assets/images/grid-inventory/shape-examples.png",
+      "upstreamPath": "src/en/assets/images/grid-inventory/shape-examples.png",
+      "sha256": "e249d834eab6992c9c36a53011076f617ce57cfc11d6b1b82ae413e868ada6b0"
+    },
+    {
+      "path": "src/ru/assets/images/grid-inventory/grid-example.png",
+      "upstreamPath": "src/en/assets/images/grid-inventory/grid-example.png",
+      "sha256": "ebc6098f2870f4be7ae46b98401c66de59abedaaead117bf96da9ac9ba3c00a0"
+    },
+    {
+      "path": "src/ru/assets/misc/dungeon_template.yml",
+      "upstreamPath": "src/en/assets/misc/dungeon_template.yml",
+      "sha256": "bdb989467e47e512c9edadb2fda23cfb9250912693956ae1651ae9920f1085b3"
+    },
+    {
+      "path": "src/ru/assets/images/mapping/oversized-hallway.png",
+      "upstreamPath": "src/en/assets/images/mapping/oversized-hallway.png",
+      "sha256": "27094267e195d4fe9c0366e1d6602203e6e833bb17279a40bbe7e56dd19825e7"
+    },
+    {
+      "path": "src/ru/assets/images/mapping/parkway-example.png",
+      "upstreamPath": "src/en/assets/images/mapping/parkway-example.png",
+      "sha256": "1be26ddb9a3c1e2aa6b2dfe99a7c5277fcf41d20c9bbc5264790b5be9134e2ac"
+    },
+    {
+      "path": "src/ru/assets/images/mapping/silver-tiles-hell.png",
+      "upstreamPath": "src/en/assets/images/mapping/silver-tiles-hell.png",
+      "sha256": "d9e150ded54d17a2b0b0b29b9ee910933d9b6fc33464913e38e3f956ef5d514a"
+    },
+    {
+      "path": "src/ru/assets/images/mapping/silver-tiles-hell-except-good.png",
+      "upstreamPath": "src/en/assets/images/mapping/silver-tiles-hell-except-good.png",
+      "sha256": "4736103a1d6f8313deeb0fb6be1bb7c1ed40028def1746a4f4013fc9c4b1f744"
+    },
+    {
+      "path": "src/ru/assets/images/mapping/mapping-release-dropdown.png",
+      "upstreamPath": "src/en/assets/images/mapping/mapping-release-dropdown.png",
+      "sha256": "95c543ad3f9c602c7d9092692409246015af34d6c898815de80511a907815ac2"
+    },
+    {
+      "path": "src/ru/assets/images/jokerroles/lil_room.png",
+      "upstreamPath": "src/en/assets/images/jokerroles/lil_room.png",
+      "sha256": "f7863c0405c62ac628c8b118eda97e7a39fcdede8682566f6431fde6af7161ba"
+    },
+    {
+      "path": "src/ru/assets/images/space-station-14/departments/security/proposals/genpop-prisoners/turnstile.png",
+      "upstreamPath": "src/en/assets/images/space-station-14/departments/security/proposals/genpop-prisoners/turnstile.png",
+      "sha256": "764a25708de8aa4bbfd106e52e01ea26c119932da96dbb6d656859b9d7b585b5"
+    },
+    {
+      "path": "src/ru/assets/images/space-station-14/departments/security/proposals/genpop-prisoners/genpop.png",
+      "upstreamPath": "src/en/assets/images/space-station-14/departments/security/proposals/genpop-prisoners/genpop.png",
+      "sha256": "9d40a42bc0ac9ee1253276b40172b2c4ae74f0edb71b6dd3ea8e5f4b412a4411"
+    },
+    {
+      "path": "src/ru/assets/images/medical/sugar.png",
+      "upstreamPath": "src/en/assets/images/medical/sugar.png",
+      "sha256": "e8ab2859da1f2140a953f1dc871cc47d40e45dfd58332a77827364062f6ecdb1"
+    },
+    {
+      "path": "src/ru/assets/images/space-station-14/departments/engineering/pow3r/hierarchicalpowerdistribution1.png",
+      "upstreamPath": "src/en/assets/images/space-station-14/departments/engineering/pow3r/hierarchicalpowerdistribution1.png",
+      "sha256": "a3ed9cd60bd6e7852b0f7458288afc09d56401d1692cdba26493d922a7f826a3"
+    },
+    {
+      "path": "src/ru/assets/images/space-station-14/departments/engineering/pow3r/hierarchicalpowerdistribution2.png",
+      "upstreamPath": "src/en/assets/images/space-station-14/departments/engineering/pow3r/hierarchicalpowerdistribution2.png",
+      "sha256": "63f5176e7771a70e4bd410feaa0b5698192c0b4b083fabf783376c198d6e0791"
+    },
+    {
+      "path": "src/ru/assets/images/space-station-14/departments/engineering/pow3r/hierarchicalpowerdistribution3.png",
+      "upstreamPath": "src/en/assets/images/space-station-14/departments/engineering/pow3r/hierarchicalpowerdistribution3.png",
+      "sha256": "341a734e692ed8ef09acdfc0ede79385eef107e315b1ca8ac17986c014559a6d"
+    },
+    {
+      "path": "src/ru/assets/images/space-station-14/departments/engineering/pow3r/distributionpriorities.png",
+      "upstreamPath": "src/en/assets/images/space-station-14/departments/engineering/pow3r/distributionpriorities.png",
+      "sha256": "5317c89e1d49feb3c7c968f3b4376c5d76e4c0e6df17e58f23209deec22dca7a"
+    },
+    {
+      "path": "src/ru/assets/images/space-station-14/departments/atmos/proposals/atmos-rework/setup.png",
+      "upstreamPath": "src/en/assets/images/space-station-14/departments/atmos/proposals/atmos-rework/setup.png",
+      "sha256": "a73771793843f8d07becb4e898c1d6eb5da0f1f0d598444bf8d985277129e077"
+    },
+    {
+      "path": "src/ru/assets/images/space-station-14/departments/atmos/proposals/atmos-air-recirculation/stationatmoshvac.png",
+      "upstreamPath": "src/en/assets/images/space-station-14/departments/atmos/proposals/atmos-air-recirculation/stationatmoshvac.png",
+      "sha256": "cb73ed6c11d86bd785df1b76d4b496771f4dea278e823ff0676e2e3c4fa0451a"
+    },
+    {
+      "path": "src/ru/assets/images/medical/peak-performance.png",
+      "upstreamPath": "src/en/assets/images/medical/peak-performance.png",
+      "sha256": "1dde7beb3ce3070e7cfe3525c153b9966c5fdc983a640d42587c482886f3ae6d"
+    },
+    {
+      "path": "src/ru/assets/images/planet/render0.png",
+      "upstreamPath": "src/en/assets/images/planet/render0.png",
+      "sha256": "28339e34b1604e17f54c53aef2ca87d79a858c747dd1ebab3a5b306078f47634"
+    },
+    {
+      "path": "src/ru/assets/images/planet/render1.png",
+      "upstreamPath": "src/en/assets/images/planet/render1.png",
+      "sha256": "63a254ff9a007dd485f7307c02fc24dcb49bc815c37791f6c7bab560dfb61aec"
+    },
+    {
+      "path": "src/ru/assets/images/planet/render2.png",
+      "upstreamPath": "src/en/assets/images/planet/render2.png",
+      "sha256": "7c67756ef80fcef1eeddccb557f9d6a4f1e3395bc11e03388fbf5185c9c725fd"
+    },
+    {
+      "path": "src/ru/assets/images/planet/render3.png",
+      "upstreamPath": "src/en/assets/images/planet/render3.png",
+      "sha256": "913393e6e4c2df874e14a1a9e6d32e5b3d6cd4dd0d5927cc1191075585a96718"
+    },
+    {
+      "path": "src/ru/assets/images/planet/render4.png",
+      "upstreamPath": "src/en/assets/images/planet/render4.png",
+      "sha256": "e6f954879206b21349811bc696474a4e7dd81c92f7da2ee6c5abc99ae4f0c831"
+    },
+    {
+      "path": "src/ru/assets/images/planet/render5.png",
+      "upstreamPath": "src/en/assets/images/planet/render5.png",
+      "sha256": "cf54c9be757494945e2f0582dbe53a76aac20795507a72b07054480525eb44aa"
+    },
+    {
+      "path": "src/ru/assets/images/planet/render5-annotated.png",
+      "upstreamPath": "src/en/assets/images/planet/render5-annotated.png",
+      "sha256": "2c38dca29402b2cdf0a2d6232d9373ec5beae42840084c34c295305bf9fcba48"
+    },
+    {
+      "path": "src/ru/assets/images/general-development/feature_proposals/designdocprocesstimeline.drawio.png",
+      "upstreamPath": "src/en/assets/images/general-development/feature_proposals/designdocprocesstimeline.drawio.png",
+      "sha256": "82df60dd0d6d4555bfde94d0fe67b54ff9cf1ae6f829ac581565a17b340333fa"
+    }
+  ],
+  "linkCorrections": [
+    {
+      "document": "src/ru/space-station-14/round-flow/antagonists/Wizard.md",
+      "original": "../space-station-14/core-design/design-principles.md",
+      "replacement": "../../core-design/design-principles.md",
+      "reason": "Исправлена неверная относительная/абсолютная ссылка оригинала без изменения целевого документа."
+    },
+    {
+      "document": "src/ru/space-station-14/round-flow/antagonists/Wizard.md",
+      "original": "../space-station-14/round-flow/antagonists.md",
+      "replacement": "../antagonists.md",
+      "reason": "Исправлена неверная относительная/абсолютная ссылка оригинала без изменения целевого документа."
+    },
+    {
+      "document": "src/ru/space-station-14/round-flow/antagonists/Wizard.md",
+      "original": "../space-station-14/departments.md",
+      "replacement": "../../departments.md",
+      "reason": "Исправлена неверная относительная/абсолютная ссылка оригинала без изменения целевого документа."
+    },
+    {
+      "document": "src/ru/space-station-14/round-flow/antagonists/Xenoborgs.md",
+      "original": "../space-station-14/core-design/design-principles.md",
+      "replacement": "../../core-design/design-principles.md",
+      "reason": "Исправлена неверная относительная/абсолютная ссылка оригинала без изменения целевого документа."
+    },
+    {
+      "document": "src/ru/space-station-14/round-flow/antagonists/Xenoborgs.md",
+      "original": "../space-station-14/round-flow/antagonists.md",
+      "replacement": "../antagonists.md",
+      "reason": "Исправлена неверная относительная/абсолютная ссылка оригинала без изменения целевого документа."
+    },
+    {
+      "document": "src/ru/space-station-14/round-flow/antagonists/Xenoborgs.md",
+      "original": "../space-station-14/departments.md",
+      "replacement": "../../departments.md",
+      "reason": "Исправлена неверная относительная/абсолютная ссылка оригинала без изменения целевого документа."
+    },
+    {
+      "document": "src/ru/general-development/feature-proposals.md",
+      "original": "/src/en/space-station-14/core-design.md",
+      "replacement": "../space-station-14/core-design.md",
+      "reason": "Исправлена неверная относительная/абсолютная ссылка оригинала без изменения целевого документа."
+    },
+    {
+      "document": "src/ru/space-station-14/mapping/guidelines.md",
+      "original": "[Command](if no tcom room)",
+      "replacement": "[командование] (если нет комнаты телекоммуникаций)",
+      "reason": "Пояснение к расположению оборудования в оригинале ошибочно оформлено как ссылка."
+    },
+    {
+      "document": "src/ru/space-station-14/round-flow/antagonists/Xenoborgs.md",
+      "original": "#Xenoborg-modules",
+      "replacement": "#xenoborg-modules",
+      "reason": "Регистр фрагмента приведён к существующему идентификатору раздела оригинала."
+    }
+  ],
+  "sourceHashNormalization": "UTF-8; окончания строк CRLF нормализованы в LF; остальные байты текста не меняются.",
+  "licenses": [
+    {
+      "path": "LICENSE",
+      "repository": "https://github.com/space-wizards/docs",
+      "commit": "e2497422b85f3e6f648234dd17439622642818ff",
+      "source": "LICENSE",
+      "sha256": "af175b9d96ee93c21a036152e1b905b0b95304d4ae8c2c921c7609100ba8df7e"
+    },
+    {
+      "path": "LICENSES/SS220-EULA-CLA.txt",
+      "repository": "https://github.com/SerbiaStrong-220/space-station-14",
+      "commit": "81ff1cfd7e3c452b67a2867a4d059d3b44c1c916",
+      "source": "CLA.txt",
+      "sha256": "7213fb16c2e459db655ac83e78a79f2006b8e1353edb6138cd3c2f9e519bae24"
+    }
+  ]
+}
