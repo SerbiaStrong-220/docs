@@ -54,7 +54,8 @@ ent-ExampleScanner = портативный сканер
 
 | Задача | Как оформить |
 |---|---|
-| Хранить или передавать ключ в компоненте, прототипе, событии, параметре метода или сетевом сообщении | [`LocId`](https://github.com/space-wizards/RobustToolbox/blob/95e34f3780adc2718f853bac02200261787b87ab/Robust.Shared/Localization/LocId.cs#L8) для обязательного ключа, `LocId?` для необязательного |
+| Хранить ключ в поле данных компонента или прототипа | Используй [`LocId`](https://github.com/space-wizards/RobustToolbox/blob/95e34f3780adc2718f853bac02200261787b87ab/Robust.Shared/Localization/LocId.cs#L8-L15) для обязательного ключа, `LocId?` для необязательного |
+| Передать ключ через параметр метода, событие или сетевое сообщение | Предпочитай `LocId` или `LocId?` с учётом существующих контрактов |
 | Передать готовый текст | `string`. Повторно искать перевод по готовой строке не нужно |
 | Сформировать сообщение в C# | `Loc.GetString` или `ILocalizationManager.GetString` там, где доступны все аргументы. Одноразовый фиксированный ключ можно указать прямо в вызове |
 | Обработать допустимое отсутствие перевода | `ILocalizationManager.TryGetString` с явной обработкой неудачи. Статический [`Loc.TryGetString`](https://github.com/space-wizards/RobustToolbox/blob/95e34f3780adc2718f853bac02200261787b87ab/Robust.Shared/Localization/Loc.cs#L37) устарел |
