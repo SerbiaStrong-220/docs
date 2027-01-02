@@ -24,7 +24,7 @@
 Словарь с ключами `EntityUid` уместен для связи между сущностями или обратного индекса. Определи владельца связи, поведение при удалении каждой стороны и правила обновления обеих сторон. Если запись описывает только одну сущность, сначала рассмотри компонент на ней.
 
 Например, [`MessengerClientComponent.Contacts`](https://github.com/SerbiaStrong-220/space-station-14/blob/3b19e6a5982fb1516c04a584e84b79ca87b4f1cb/Content.Server/SS220/Messenger/MessengerClientComponent.cs#L14) сопоставляет сервер мессенджера с ID контакта на нём.
-При [привязке клона](https://github.com/SerbiaStrong-220/space-station-14/blob/3b19e6a5982fb1516c04a584e84b79ca87b4f1cb/Content.Server/SS220/Messenger/MessengerServerSystem.Registration.cs#L285) метод [`LinkClient`](https://github.com/SerbiaStrong-220/space-station-14/blob/3b19e6a5982fb1516c04a584e84b79ca87b4f1cb/Content.Server/SS220/Messenger/MessengerServerSystem.Registration.cs#L314) переносит связи с теми же контактами. Так ID-карты оригинала и клона получают доступ к одним и тем же аккаунтам.
+При [привязке клона](https://github.com/SerbiaStrong-220/space-station-14/blob/3b19e6a5982fb1516c04a584e84b79ca87b4f1cb/Content.Server/SS220/Messenger/MessengerServerSystem.Registration.cs#L285-L292) метод [`LinkClient`](https://github.com/SerbiaStrong-220/space-station-14/blob/3b19e6a5982fb1516c04a584e84b79ca87b4f1cb/Content.Server/SS220/Messenger/MessengerServerSystem.Registration.cs#L314-L335) добавляет контакты оригинала на ID-карту клона через `TryAdd`. Записи для серверов, где у клона уже есть свой аккаунт, остаются без изменений. Если не удалось добавить ни одной записи, `TryLinkClone` возвращает `false`.
 
 ## Кэширование производных данных
 

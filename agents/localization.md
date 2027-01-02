@@ -42,10 +42,14 @@ ent-ExampleScanner = портативный сканер
     .suffix = Учебный
 ```
 
-[При получении данных сущности](https://github.com/space-wizards/RobustToolbox/blob/95e34f3780adc2718f853bac02200261787b87ab/Robust.Shared/Localization/LocalizationManager.Entity.cs#L52) движок обходит сам прототип и родителей. Для каждого берётся его `localizationId`, если он задан. Иначе используется `ent-` с ID **исходной запрошенной сущности**, даже на шаге обработки родителя.
+При [наследовании полей YAML](prototypes.md#наследование-и-переопределение) потомок может получить значения от абстрактного родителя, в том числе `localizationId`.
 
+При [поиске перевода](https://github.com/space-wizards/RobustToolbox/blob/95e34f3780adc2718f853bac02200261787b87ab/Robust.Shared/Localization/LocalizationManager.Entity.cs#L59-L63) движок сначала проверяет сам прототип, затем [обходит его родителей](https://github.com/space-wizards/RobustToolbox/blob/95e34f3780adc2718f853bac02200261787b87ab/Robust.Shared/Prototypes/PrototypeManager.cs#L130-L143). Абстрактных родителей он пропускает и через них к предкам не переходит.
+
+- На каждом шаге движок использует `localizationId` текущего прототипа. Если поле не задано, он берёт `ent-` с ID **исходной запрошенной сущности**, даже на шаге обработки родителя.
 - Из найденного сообщения движок заполняет недостающие имя, описание и суффикс. Затем для ещё пустых значений учитывает `name`, `description` и `suffix` текущего прототипа. Если суффикс так и не найден, проверяет [категории сущности](https://github.com/space-wizards/RobustToolbox/blob/95e34f3780adc2718f853bac02200261787b87ab/Robust.Shared/Localization/LocalizationManager.Entity.cs#L129).
 - Например, для `ExampleScanner` с родителем `BaseScanner` без явного `localizationId` поиск не переключается автоматически с `ent-ExampleScanner` на `ent-BaseScanner`. Если нужно общее название, проверь фактический ключ и итоговые атрибуты у обоих прототипов.
+- Если у `ExampleScanner` и его абстрактного родителя `BaseScanner` разные `localizationId`, описание `.desc` из сообщения родителя не подставится, даже если у `ExampleScanner` нет своего описания.
 
 Не записывай ключ перевода в YAML-поля `name` и `description` сущности.
 Для других типов прототипов проверь объявление поля в C# и способ его чтения. В поле типа `LocId` передавай ключ.
